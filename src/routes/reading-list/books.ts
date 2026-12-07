@@ -12,6 +12,12 @@ export type Book = {
 export const books: Book[] = [
     {
         year: 2026,
+        title: 'The Impossible Climb: Alex Honnold, El Capitan, and the Climbing Life',
+        author: 'Mark Synnott',
+        audiobook: true,
+    },
+    {
+        year: 2026,
         title: 'The Curve of Time',
         author: 'M. Wylie Blanchet',
         audiobook: false,
