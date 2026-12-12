@@ -8,8 +8,8 @@ category: Tech
 ---
 
 <script>
-  import Image from 'svimg/Image.svelte'
-  import Caption from '#lib/components/images/Caption.svelte'
+    import Image from 'svimg/Image.svelte'
+    import Caption from '#lib/components/images/Caption.svelte'
 </script>
 
 <Image src="/journal-images/LG-screen-and-keyboard.jpg" alt="LG 27UD68-W" />
@@ -31,20 +31,23 @@ Reviews on this LG monitor were somewhat scarce, save for some customer reviews 
 The on-screen display (OSD) is managed by a single joystick on the bottom of the panel with five possible inputs: four cardinal directions and a click. It is good fun to use, though the joystick itself blinks while the monitor is sleeping (brightly enough for light to bleed into nearby vent holes), which cannot be disabled in the OSD. If this monitor is used in a bedroom, some electrical tape may be necessary to dim the blinking. LG makes a macOS app called OnScreen Control that allows you to change various settings without going through the OSD.
 
 <Caption text="OnScreen Control">
-<Image src="/journal-images/LG-OnScreen-Control.png" alt="OnScreen Control" />
+    <Image
+        src="/journal-images/LG-OnScreen-Control.png"
+        alt="OnScreen Control"
+    />
 </Caption>
 
 ## Performance
 
-Ever since Apple rewrote the entire macOS GUI to work on Retina displays starting with the first-gen MacBook Pro with Retina Display in 2012, running macOS at [scaled resolutions](https://www.anandtech.com/show/6023/the-nextgen-macbook-pro-with-retina-display-review/6) has come with the warning of reduced performance. To run the LG in “Looks like 2560 x 1440” mode means that macOS is rendering a virtual 5120 x 2880 (5K) image (exactly double 2560 x 1440) then downsampling it to 3840 x 2160 (4K), which is perhaps _more_ work than running a 5K display since no floating-point downsampling is necessary if everything is kept in 5K. (The Late 2013 Retina MacBook Pro can in fact [run a single 5K display](https://macperformanceguide.com/blog/2015/20150618_1334-DellUP2715K-worksOn2013MacBookPro.html) using both Thunderbolt 2 ports.) Interestingly, the 2015 MacBook [defaults to a scaled resolution](https://www.anandtech.com/show/9136/the-2015-macbook-review/7), so the “affect[ed] performance” of scaled resolutions may not be as ominous as it sounds, particularly with a discrete GPU.
+Ever since Apple rewrote the entire macOS GUI to work on Retina displays starting with the first-gen MacBook Pro with Retina Display in 2012, running macOS at [scaled resolutions](https://www.anandtech.com/show/6023/the-nextgen-macbook-pro-with-retina-display-review/6) has come with the warning of reduced performance. To run the LG in “Looks like 2560 x 1440” mode means that macOS is rendering a virtual 5120 x 2880 (5K) image (exactly double 2560 x 1440) then downsampling it to 3840 x 2160 (4K), which is perhaps _more_ work than running a 5K display since no floating-point downsampling is necessary if everything is kept in 5K. (The Late 2013 Retina MacBook Pro can in fact [run a single 5K display](https://macperformanceguide.com/blog/2015/20150618_1334-DellUP2715K-worksOn2013MacBookPro.html) using both Thunderbolt 2 ports.) Interestingly, the 2015 MacBook [defaults to a scaled resolution](https://www.anandtech.com/show/9136/the-2015-macbook-review/7), so the “affect\[ed\] performance” of scaled resolutions may not be as ominous as it sounds, particularly with a discrete GPU.
 
 Running the 4K display in the default “Looks like 1920 x 1080” mode really isn’t ideal since text and interface elements are huge, and the additional screen real estate of 1440p is missing. I have been running the LG in 1440p mode along with the MacBook Pro’s native display at its default resolution (2880 x 1800 in “Looks like 1440 x 900” mode) for almost two months now, and the setup doesn’t seem to run all that slower or hotter compared to a non-4K 1440p monitor for _most_ tasks.
 
 <Caption text="1440p mode">
-<Image src="/journal-images/LG-1440p.png" alt="1440p mode" />
+    <Image src="/journal-images/LG-1440p.png" alt="1440p mode" />
 </Caption>
 
-Playing 4K YouTube videos seems to be much more optimized in Safari than in Chrome: fullscreen 4K video playback in Chrome causes an audible fan-speed spike to 5000 RPM or more, whereas 4K playback in Safari is quieter with a max fan speed of around 3600 RPM. (**UPDATE August 3, 2018**: Google has [changed the codec](https://9to5mac.com/2017/01/12/youtube%E2%80%A4com-no-longer-supports-4k-video-playback-in-safari/) of 4K YouTube videos, and 4K YouTube playback is no longer supported in Safari. Back to noisy Chrome for 4K YouTube viewing, _sigh_.)
+Playing 4K YouTube videos seems to be much more optimized in Safari than in Chrome: fullscreen 4K video playback in Chrome causes an audible fan-speed spike to 5000 RPM or more, whereas 4K playback in Safari is quieter with a max fan speed of around 3600 RPM. (*UPDATE August 3, 2018*: Google has [changed the codec](https://9to5mac.com/2017/01/12/youtube%E2%80%A4com-no-longer-supports-4k-video-playback-in-safari/) of 4K YouTube videos, and 4K YouTube playback is no longer supported in Safari. Back to noisy Chrome for 4K YouTube viewing, _sigh_.)
 
 Other resource-hungry tasks like editing RAW photos in Lightroom 6.6.1 do tend to max out the fans; again, relative to a lower-resolution 1440p monitor, performance is still very similar in terms of frame rates and fan speeds, which is to say that in demanding tasks—4K display vs. 1440p or less—the fans will be _cranked_. The additional resolution of 4K is especially nice for photo editing, one of my main reasons for wanting a 4K display.
 
@@ -71,7 +74,10 @@ Though this doesn’t directly relate to the LG review, here are some findings o
 I tried everything: disconnecting and reconnecting the mouse, re-pairing the mouse, resetting the NVRAM, resetting the SMC, and not running the laptop in clamshell mode. Restarting my computer would sometimes give up to a few hours of reliable Bluetooth connection, but the issues always returned. It turns out that the source of all this trouble was the monitor cable. When I first got the LG, I carelessly tucked the mini-DP-to-DP cable underneath the laptop that sits raised on my custom laptop stand. Moving the cable a few inches lower to the underneath of the desk eliminated the interference completely.
 
 <Caption text="Display cable interference">
-<Image src="/journal-images/LG-interference.jpg" alt="Display cable interference" />
+    <Image
+        src="/journal-images/LG-interference.jpg"
+        alt="Display cable interference"
+    />
 </Caption>
 
 ## 4K Gaming
@@ -90,7 +96,7 @@ Given that I use a laptop as my primary computer, an external 4K display was the
 
 The LG 27UD68-W is a fantastic upgrade over 1440p and is currently the most affordable IPS 4K display. What it lacks in stand adjustability and connectivity (no USB hub, only two HDMI and one DP inputs), it makes up for with its excellent IPS panel and modern, no-frills design. Apple now [has its eye on LG panels](https://www.macrumors.com/2016/08/29/new-macbook-pro-air-oct-amd-imacs-5k-display-lg/), though a rumoured standalone Apple 5K display will undoubtedly be well above the $550 CAD price point, which you can spend _today_ on this great LG monitor.
 
-**UPDATE August 3, 2018**: Much has changed in the two years since I wrote this review. As expected, Apple/LG released the wide-gamut [UltraFine 5K Display](https://www.macrumors.com/2016/10/27/apple-4k-5k-lg-displays-new-macbook-pro/) in October 2016 for $1700 CAD, while Apple is [rumoured](https://www.macrumors.com/2017/04/04/apple-updates-mac-pro-and-more/) to be re-entering the external display market.
+*UPDATE August 3, 2018*: Much has changed in the two years since I wrote this review. As expected, Apple/LG released the wide-gamut [UltraFine 5K Display](https://www.macrumors.com/2016/10/27/apple-4k-5k-lg-displays-new-macbook-pro/) in October 2016 for $1700 CAD, while Apple is [rumoured](https://www.macrumors.com/2017/04/04/apple-updates-mac-pro-and-more/) to be re-entering the external display market.
 
 The LG 27UD68-W is no longer available, though its price remained relatively constant over the 2+ years it was on sale—about $550 CAD—thus justifying my relatively early adoption (it’s always regrettable when the price of new tech plummets immediately after you “invest” in it). The 27UD68-W has been superseded by the [27UK600-W](https://www.memoryexpress.com/Products/MX71916), with the only appreciable difference being that the newer model now has HDR 10 support. While the 27UK600-W lacks the crispness of 5K and high-gamut support (only sRGB vs. DCI-P3) of the LG UltraFine, it commands a modest price tag of only $500 CAD.
 

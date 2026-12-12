@@ -8,12 +8,12 @@ category: Tech
 ---
 
 <script>
-  import Image from 'svimg/Image.svelte'
+    import Image from 'svimg/Image.svelte'
 </script>
 
 <Image src="/journal-images/arma3nv.jpg" alt="Arma III screenshot" />
 
-**3:56 AM, July 24, 2035**  
+*3:56 AM, July 24, 2035*\
 _Inland Malden, a fictional Mediterranean Island_
 
 Deep behind enemy lines, my Special Forces team of four has been tasked with eliminating an enemy mortar position. Before a larger invasion begins, this particularly pesky battery must be silenced. Its location seems to be constantly changing, however, necessitating a more precise strike.
@@ -117,4 +117,4 @@ Total upgrade cost: $150. Affordably revitalizing a trusty-but-dated piece of eq
 
 Projects like this are fun diversions that do not need to cost much money—a great way to keep occupied until we can get outside again.
 
-**UPDATE May 5, 2020**: I sold my GeForce GTX 670 for $50, bringing the total upgrade cost to an even $100.
+*UPDATE May 5, 2020*: I sold my GeForce GTX 670 for $50, bringing the total upgrade cost to an even $100.

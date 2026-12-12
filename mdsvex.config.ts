@@ -1,28 +1,23 @@
-import * as path from 'path'
-import rehypeAutolinkHeadings from 'rehype-autolink-headings'
-import rehypeExternalLinks from 'rehype-external-links'
-import rehypeSlug from 'rehype-slug'
+import { anchors } from '@mdsvex/plugin-anchors'
+import { external_links } from '@mdsvex/plugin-external-links'
+import type { MdsvexOptions } from 'mdsvex'
 
-import { frontMatterSlug } from './src/lib/markdown/front-matter.ts'
-import remarkFootnotes from './src/lib/markdown/remark-footnotes.ts'
-
-const layoutRoot = path.resolve('src/lib/components/layout')
-
-const config = {
+const config: MdsvexOptions = {
     extensions: ['.svelte.md', '.md', '.svx'],
 
-    layout: {
-        page: path.join(layoutRoot, 'Page.svelte'),
+    templates: {
+        page: '#lib/components/layout/Page.svelte',
     },
 
-    remarkPlugins: [frontMatterSlug, remarkFootnotes],
-    rehypePlugins: [
-        rehypeSlug,
-        [rehypeAutolinkHeadings, { behavior: 'wrap' }],
-        [
-            rehypeExternalLinks,
-            { target: '_blank', rel: ['noopener', 'noreferrer'] },
-        ],
+    // 0.x defaults this site’s copy was written for
+    smart_punctuation: true,
+    heading_ids: true,
+    // 0.x rendered fences as plain code, with no highlighting theme
+    highlight: false,
+
+    plugins: [
+        anchors({ position: 'wrap' }),
+        external_links({ target: '_blank' }),
     ],
 }
 

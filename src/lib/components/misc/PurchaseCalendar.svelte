@@ -9,11 +9,11 @@
 >
     <input type="hidden" name="cmd" value="_s-xclick" />
     <input type="hidden" name="hosted_button_id" value="HQKP3FLVYQKTQ" />
-    <button class="button" type="submit"
-        >Purchase <span class="right">
+    <button class="button" type="submit">
+        Purchase <span class="right">
             <RightChevron />
-        </span></button
-    >
+        </span>
+    </button>
     <img
         alt=""
         border="0"

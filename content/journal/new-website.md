@@ -2,15 +2,15 @@
 title: That New-Website Look
 description: Rebuilding this website using SvelteKit.
 author: Russell McWhae
-date: 2021-11-00
+date: 2021-10-31
 draft: 0
 category: Tech
 ---
 
 <script>
-  import Image from 'svimg/Image.svelte'
-  import ThemeSwitcher from '#lib/components/nav/ThemeSwitcher.svelte'
-  import Caption from '#lib/components/images/Caption.svelte'
+    import Image from 'svimg/Image.svelte'
+    import ThemeSwitcher from '#lib/components/nav/ThemeSwitcher.svelte'
+    import Caption from '#lib/components/images/Caption.svelte'
 </script>
 
 ## Introduction
@@ -27,25 +27,31 @@ My goal in redesigning this website was to keep it as simple as possible. Except
 
 It has been said that good design doesn’t start in a vacuum. Here are a number of websites that served as visual inspiration for this redesign (and sometimes code too—thanks to all who open-sourced their repos):
 
-- https://airbnb.ca
-- https://kentcdodds.com/
-- https://fantinel.dev/
-- http://lucaorio.com/
-- https://jwie.be/
-- https://rosshill.ca/
+- <https://airbnb.ca>
+- <https://kentcdodds.com/>
+- <https://fantinel.dev/>
+- <http://lucaorio.com/>
+- <https://jwie.be/>
+- <https://rosshill.ca/>
 
 I have borrowed or adapted certain design elements from each of these websites, among many others. To start with a blank slate, to then take ideas from other sources, and ultimately to morph them into a new creation and see it take on a style of its own is what makes the creative process so satisfying to me.
 
 I created mockups in Adobe XD. A long-since-abandoned mockup actually included a left-hand menu (it actually exists in code somewhere way back in the repo history):
 
-<Caption text='An early mockup with a left-hand menu.'>
-<Image src="/journal-images/new-website-left-menu.png" alt="An early mockup with a left-hand menu." />
+<Caption text="An early mockup with a left-hand menu.">
+    <Image
+        src="/journal-images/new-website-left-menu.png"
+        alt="An early mockup with a left-hand menu."
+    />
 </Caption>
 
 In practice, however, the left-hand menu didn’t balance well with other content—it more strongly said “documentation website” rather than “professional portfolio”. Moving the menu back to the top achieved much better visual harmony. _Iterate, iterate, iterate._ I hate to think how many commits have a message no more specific than “style updates”. Here is a comparison showing the final mockup and the actual coded website:
 
-<Caption text='Website mockup (left) vs. actual site (right).'>
-<Image src="/journal-images/new-website-mockup-vs-actual.jpg" alt="Website mockup (left) vs. actual site (right)." />
+<Caption text="Website mockup (left) vs. actual site (right).">
+    <Image
+        src="/journal-images/new-website-mockup-vs-actual.jpg"
+        alt="Website mockup (left) vs. actual site (right)."
+    />
 </Caption>
 
 Depending on your device settings, you may be viewing this site in light or dark mode. This can be changed in the menu, or via this convenient button:
@@ -123,8 +129,11 @@ If you want to get really fancy, use [adapter-netlify](https://github.com/svelte
 
 I have maintained a personal website as far back as 2006. Here is an old screenshot I dredged up:
 
-<Caption text='My website in 2006.'>
-<Image src="/journal-images/new-website-2006.jpg" alt="My website in 2006." />
+<Caption text="My website in 2006.">
+    <Image
+        src="/journal-images/new-website-2006.jpg"
+        alt="My website in 2006."
+    />
 </Caption>
 
 Needless to say, my website has come a long way.

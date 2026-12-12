@@ -7,7 +7,7 @@ category: Tech
 ---
 
 <script>
-  import Image from 'svimg/Image.svelte'
+    import Image from 'svimg/Image.svelte'
     import Caption from '#lib/components/images/Caption.svelte'
 </script>
 
@@ -36,7 +36,7 @@ Connection: keep-alive
 Pragma: no-cache
 Cache-Control: no-cache
 Upgrade-Insecure-Requests: 1
-User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10\_14\_6) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/76.0.3809.132 Safari/537.36
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_14_6) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/76.0.3809.132 Safari/537.36
 DNT: 1
 Accept: text/html,application/xhtml+xml,…
 Accept-Encoding: gzip, deflate
@@ -68,7 +68,7 @@ Content-Length: 606
 <!-- ... html continues ... -->
 ```
 
-From here, we see that an HTTP/1.1 response has been sent with the status code of 200 (OK). The HTML code that renders this web page in your browser is also sent. (See [https://http.cat/](https://http.cat/) for a fun representation of the various HTTP status codes.) This is the basic premise of HTTP: a browser (or client) sends an HTTP request to a server, and the server responds in turn with an HTTP response.
+From here, we see that an HTTP/1.1 response has been sent with the status code of 200 (OK). The HTML code that renders this web page in your browser is also sent. (See <https://http.cat/> for a fun representation of the various HTTP status codes.) This is the basic premise of HTTP: a browser (or client) sends an HTTP request to a server, and the server responds in turn with an HTTP response.
 
 Diving a bit deeper, HTTP runs over a TCP/IP connection, a set of network transport protocols for machines to communicate with each other (in our case, your web browser and the server). This gets into networking, which is beyond the scope of this article, but the important point here is to appreciate that _how_ HTTP interacts with TCP can dictate page-loading performance. For example, HTTP/1.1 brought the vital advancement over HTTP/1.0 of maintaining the client-host connection via a request-header ‘keepalive’ flag, wherein subsequent client requests could recycle an existing TCP connection to the server for improved network efficiency (notably, each request had to wait for any previous requests to finish). For a good primer on this, see _Chua Hock-Chuan’s_ [HTTP (HyperText Transfer Protocol)](https://www.ntu.edu.sg/home/ehchua/programming/webprogramming/HTTP_Basics.html). Such an improvement was prompted by the drive for increased performance, a theme we see repeatedly throughout the history of the HTTP protocol.
 
@@ -80,10 +80,13 @@ After many years of global use, performance limits in HTTP/1.1 were being tested
 
 ## Advantages of HTTP/2
 
-HTTP/2’s main advantage over HTTP/1.1 is performance. Akamai made a [clever demo](https://http2.akamai.com/demo) illustrating HTTP/2’s **up to 2x** speed increase:
+HTTP/2’s main advantage over HTTP/1.1 is performance. Akamai made a [clever demo](https://http2.akamai.com/demo) illustrating HTTP/2’s *up to 2x* speed increase:
 
 <Caption text="Akamai demo: up to 2x speed increase in HTTP/2.">
-<Image src="/journal-images/http2-akamai.png" alt="Akamai demo: up to 2x speed increase in HTTP/2." />
+    <Image
+        src="/journal-images/http2-akamai.png"
+        alt="Akamai demo: up to 2x speed increase in HTTP/2."
+    />
 </Caption>
 
 This drastically reduced load time is the result of several new features in HTTP/2:
@@ -94,7 +97,7 @@ HTTP/2 encodes HTTP requests and responses in binary in contrast to the plaintex
 
 ### Request and response multiplexing
 
-HTTP/2 can send multiple resources (HTML files, images, CSS files, JavaScript files, etc.) over a **single** TCP connection. Previously, in HTTP/1.1, between four and eight TCP connections per domain per page could be opened by the browser (with many web pages contacting multiple domains in a practice known as ‘domain sharding’ — more on this later), potentially congesting network traffic, while also being subject to head-of-line blocking (new requests on a given connection had to wait for any previous requests to finish). In HTTP/2, multiplexing enables the asynchronous delivery of responses, heavily speeding up asset delivery to the client. It is assuredly the major reason to upgrade to HTTP/2.
+HTTP/2 can send multiple resources (HTML files, images, CSS files, JavaScript files, etc.) over a *single* TCP connection. Previously, in HTTP/1.1, between four and eight TCP connections per domain per page could be opened by the browser (with many web pages contacting multiple domains in a practice known as ‘domain sharding’ — more on this later), potentially congesting network traffic, while also being subject to head-of-line blocking (new requests on a given connection had to wait for any previous requests to finish). In HTTP/2, multiplexing enables the asynchronous delivery of responses, heavily speeding up asset delivery to the client. It is assuredly the major reason to upgrade to HTTP/2.
 
 ### Stream prioritization
 
@@ -114,8 +117,13 @@ While performance enhancements are highly desirable in web development, adoption
 
 Having remained largely ignorant of the onset of HTTP/2, I was delighted to find that [my website](/) was delivered over the HTTP/2 protocol, without any updating or configuring on my part (Yes, my homepage comes in at a hefty 4.8 MB download, contradicting my earlier remark about web-page optimization. For now, this is a case of _do as I say, not as I do_):
 
-<Caption text="My portfolio homepage (a previous version). Note the “h2” under Protocol corresponding to HTTP/2.">
-<Image src="/journal-images/http2-site.png" alt="My portfolio homepage. Note the “h2” under Protocol corresponding to HTTP/2." />
+<Caption
+    text="My portfolio homepage (a previous version). Note the “h2” under Protocol corresponding to HTTP/2."
+>
+    <Image
+        src="/journal-images/http2-site.png"
+        alt="My portfolio homepage. Note the “h2” under Protocol corresponding to HTTP/2."
+    />
 </Caption>
 
 As support for HTTP/2 required updates to both web servers and web browsers alike, adoption was low at its inception in 2015 but has since grown substantially: current usage of HTTP/2 sits at [just over 40%](https://w3techs.com/technologies/details/ce-http2/all/all) at the time of this writing. [Most modern browsers](https://caniuse.com/#feat=http2) also started supporting HTTP/2 in 2015. Its use should steadily increase going forward.
@@ -137,8 +145,13 @@ Certain optimization techniques intended for HTTP/1.1 are still considered good 
 
 HTTP/3, previously known as HTTP-over-QUIC, is the next major revision to the HTTP protocol and aims to further reduce client-server latency and page-load times. It accomplishes this by forgoing the familiar TCP network transport layer for the newer QUIC (Quick UDP Internet Connections) transport layer. QUIC is already being tested on certain websites such as [YouTube](https://www.youtube.com/). For more information on this upcoming standard, see _Tonino Jankov’s_ [What Is HTTP/3 — Lowdown on the Fast New UDP-Based Protocol](https://kinsta.com/blog/http3/).
 
-<Caption text="YouTube network requests in Chrome Developer Tools. Note the “http/2+quic/46” protocol corresponding to HTTP/3.">
-<Image src="/journal-images/http2-devtools.png" alt="YouTube network requests in Chrome Developer Tools. Note the “http/2+quic/46” protocol corresponding to HTTP/3." />
+<Caption
+    text="YouTube network requests in Chrome Developer Tools. Note the “http/2+quic/46” protocol corresponding to HTTP/3."
+>
+    <Image
+        src="/journal-images/http2-devtools.png"
+        alt="YouTube network requests in Chrome Developer Tools. Note the “http/2+quic/46” protocol corresponding to HTTP/3."
+    />
 </Caption>
 
 ## Final words

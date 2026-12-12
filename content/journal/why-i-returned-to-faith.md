@@ -51,7 +51,7 @@ John Gruber, Apple commentator extraordinaire, whose website I have read almost 
 
 > “We” don’t speak in tongues; religious nutjobs do, and they do it because they believe in superstitious nonsense. …
 >
-> **UPDATE**: … this post was, I suppose unsurprisingly, controversial. One word I’ve seen from those whom I presume to be Pentecostals or other evangelical Christians is “hate” … A lack of respect is not hatred; I do not respect superstitious nonsense. But this framing—equating lack of respect with hatred—is what keeps many from criticizing nonsensical religious views.
+> *UPDATE*: … this post was, I suppose unsurprisingly, controversial. One word I’ve seen from those whom I presume to be Pentecostals or other evangelical Christians is “hate” … A lack of respect is not hatred; I do not respect superstitious nonsense. But this framing—equating lack of respect with hatred—is what keeps many from criticizing nonsensical religious views.
 
 In his [comic](http://theoatmeal.com/comics/religion) _How to suck at your religion_, The Oatmeal asks:
 
@@ -87,7 +87,7 @@ This notion of exaggerating the likelihood of extremely improbable events applie
 
 > Even those who look askance at religious faith have been forced to conclude that the odds against the spontaneous creation of life are so absurdly high that there must be more to the creation story than mere materialistic processes. They can’t help but invoke the only word that seems to realistically account for it all: _miracle_. It’s a label many scientists are loathe to use but which the circumstances seem to demand.
 
-Human intuition may want to cling to the belief that evolution is _possible_—which is to say that everything in the universe developed without prompt from a random collision of particles through to a primordial soup of chemicals floating in a vast ocean and ultimately to complex breathing, reproducing organisms—given enough time. Realistically, however, such odds are so astoundingly low that something as unlikely as winning the lottery must be innumerable orders of magnitude _likelier_ in comparison. On winning lotteries, Derek Miller [said that](http://www.penmachine.com/2010/10/randomness) “[he] might do better wandering around town hoping to find a few million dollars lost in a bag on the street (which [has happened](http://news.bbc.co.uk/2/hi/americas/573472.stm), here in Vancouver).”
+Human intuition may want to cling to the belief that evolution is _possible_—which is to say that everything in the universe developed without prompt from a random collision of particles through to a primordial soup of chemicals floating in a vast ocean and ultimately to complex breathing, reproducing organisms—given enough time. Realistically, however, such odds are so astoundingly low that something as unlikely as winning the lottery must be innumerable orders of magnitude _likelier_ in comparison. On winning lotteries, Derek Miller [said that](http://www.penmachine.com/2010/10/randomness) “\[he\] might do better wandering around town hoping to find a few million dollars lost in a bag on the street (which [has happened](http://news.bbc.co.uk/2/hi/americas/573472.stm), here in Vancouver).”
 
 For life to exist in the universe, numerous physical parameters require such _extremely_ precise adjustment that our intuition may deceive us when it comes to understanding the extent of precision required. Robin Collins, a philosophy professor, explains just how finely tuned the gravitational constant is in an interview with Lee Strobel in _The Case for a Creator_:
 
@@ -141,13 +141,13 @@ Strobel suggests that “there are more than thirty separate physical or cosmolo
 
 Our own understanding of design may provide insight into the notion of intelligent design to the universe. In automotive jargon, it is common to talk about the “evolution” of a certain model of vehicle, yet the subtle refinements and improvements in each new generation can be reasonably attributed to human—that is, intelligent—design. It is a descent-with-modification process, taking existing design ideas and tweaking them in subsequent model versions. Particularly radical changes—electric cars, for example—certainly require intelligent design. In an interview with Jonathan Wells, a scholar with doctorates in both religious studies and molecular and cell biology, Lee Strobel records Jonathan’s explanation of intelligent design being a driving factor (ba-dum tsh) behind descent-with-modification processes:
 
-> “Phillip Johnson coined [the term Berra’s Blunder] based on a book that was written by a biologist named Tim Berra in 1990. Berra compared the fossil record to a series of automobile models, saying that if you compare a 1953 and 1954 Corvette side by side, and then a 1954 and 1955 Corvette and so on, then it becomes obvious that there has been descent with modification. He said this is what paleontologists do with fossils, ‘and the evidence is so solid and comprehensive that it cannot be denied by reasonable people.’
+> “Phillip Johnson coined \[the term Berra’s Blunder\] based on a book that was written by a biologist named Tim Berra in 1990. Berra compared the fossil record to a series of automobile models, saying that if you compare a 1953 and 1954 Corvette side by side, and then a 1954 and 1955 Corvette and so on, then it becomes obvious that there has been descent with modification. He said this is what paleontologists do with fossils, ‘and the evidence is so solid and comprehensive that it cannot be denied by reasonable people.’
 >
 > “Far from demonstrating his point, the illustration shows that a designer could have been involved,” Wells said. “These successive models of the Corvette are based on plans drawn up by engineers, so there’s intelligence at work to guide and implement the process. If you wanted to demonstrate that the similar features resulted from a Darwinian process, you would have to show that once you somehow got an automobile, the natural forces of rust, wind, water, and gravity would turn one model into its successor.”
 
 Descent-with-modification processes thus _may_ be attributable to an intelligent designer. Additionally, consider the Martian biosphere analogy in _The Case for a Creator_:
 
-> “I [Collins] like to use the analogy of astronauts landing on Mars and finding an enclosed biosphere, sort of like the domed structure that was built in Arizona a few years ago. At the control panel they find that all the dials for its environment are set just right for life. The oxygen ratio is perfect; the temperature is seventy degrees; the humidity is fifty percent; there’s a system for replenishing the air; there are systems for producing food, generating energy, and disposing of wastes. Each dial has a huge range of possible settings, and you can see if you were to adjust one or more of them just a little bit, the environment would go out of whack and life would be impossible. What conclusion would you draw from that?”
+> “I \[Collins\] like to use the analogy of astronauts landing on Mars and finding an enclosed biosphere, sort of like the domed structure that was built in Arizona a few years ago. At the control panel they find that all the dials for its environment are set just right for life. The oxygen ratio is perfect; the temperature is seventy degrees; the humidity is fifty percent; there’s a system for replenishing the air; there are systems for producing food, generating energy, and disposing of wastes. Each dial has a huge range of possible settings, and you can see if you were to adjust one or more of them just a little bit, the environment would go out of whack and life would be impossible. What conclusion would you draw from that?”
 >
 > The answer was obvious. “That someone took great care in designing and building it,” I said.
 >
@@ -185,96 +185,96 @@ Furthermore, Darwin’s tree supposes that numerous transitional forms should ex
 >
 > Since that time I have come to learn that the fossil record has utterly let Darwin down. Michael Denton, in his book _Evolution: A Theory in Crisis_, summarized the bleak situation this way:
 >
-> > …[T]he universal experience of paleontology … [is that] while the rocks have continually yielded new and exciting and even bizarre forms of life … what they have never yielded is any of Darwin’s myriads of transitional forms. Despite the tremendous increase in geological activity in every corner of the globe and despite the discovery of many strange and hitherto unknown forms, the infinitude of connecting links has still not been discovered and the fossil record is about as discontinuous as it was when Darwin was writing the _Origin_. The intermediates have remained as elusive as ever and their absence remains, a century later, one of the most striking characteristics of the fossil record.
+> > …\[T\]he universal experience of paleontology … \[is that\] while the rocks have continually yielded new and exciting and even bizarre forms of life … what they have never yielded is any of Darwin’s myriads of transitional forms. Despite the tremendous increase in geological activity in every corner of the globe and despite the discovery of many strange and hitherto unknown forms, the infinitude of connecting links has still not been discovered and the fossil record is about as discontinuous as it was when Darwin was writing the _Origin_. The intermediates have remained as elusive as ever and their absence remains, a century later, one of the most striking characteristics of the fossil record.
 
 Think Darwinian evolution is a foolproof scientific theory? Do your own investigation and decide where the facts point. Strobel had been an atheist before undertaking an in-depth investigation on the scientific evidence for intelligent design to the universe. Perhaps the effort required to properly undertake such an investigation prevents many from reaching their own conclusions instead of listening to the strongest opinions.
 
 If there is an intelligent designer to the universe, then such a master designer’s existence cannot be ruled out simply because said designer seems invisible. C.S. Lewis explains in an analogy to architecture in _Mere Christianity_: “If there was a controlling power outside the universe, it could not show itself to us as one of the facts inside the universe—no more than the architect of a house could actually be a wall or staircase or fireplace in that house.”
 
-Let’s therefore examine what the Bible itself says about intelligent design beyond the unsophisticated Sunday-school explanation “God created the heavens and the earth” (Genesis 1). Some insight comes in the Book of Job, the Old Testament classic on suffering, in which God allows Satan to harm Job, a “blameless and upright” man (Job 1:1), after Satan suggests that Job is only faithful because God has blessed him extensively (Job’s prosperity included 10 children, 7000 sheep, 3000 camels, 500 oxen, 500 female donkeys, and many servants [Job 1:2–3]). Satan destroys almost everything of Job’s, including his property, children, and health—“loathsome sores from the sole of his foot to the crown of his head” (Job 2:7)—to the point that Job’s own wife tells him to “Curse God and die” (Job 2:9). Job nevertheless maintains his faithfulness and blamelessness but eventually demands answers for his suffering from God himself, as Ravi Zacharias explains in _The Real Face of Atheism_:
+Let’s therefore examine what the Bible itself says about intelligent design beyond the unsophisticated Sunday-school explanation “God created the heavens and the earth” (Genesis 1). Some insight comes in the Book of Job, the Old Testament classic on suffering, in which God allows Satan to harm Job, a “blameless and upright” man (Job 1:1), after Satan suggests that Job is only faithful because God has blessed him extensively (Job’s prosperity included 10 children, 7000 sheep, 3000 camels, 500 oxen, 500 female donkeys, and many servants \[Job 1:2–3\]). Satan destroys almost everything of Job’s, including his property, children, and health—“loathsome sores from the sole of his foot to the crown of his head” (Job 2:7)—to the point that Job’s own wife tells him to “Curse God and die” (Job 2:9). Job nevertheless maintains his faithfulness and blamelessness but eventually demands answers for his suffering from God himself, as Ravi Zacharias explains in _The Real Face of Atheism_:
 
 > Job had become weary of his pain and sought a just answer for it. The constant implication of Job’s questioning was that he already “knew” so much and needed to “know” why he, an innocent man, was suffering. As the story unfolded, Job threw a flurry of questions at his philosopher friends, who valiantly tried to answer him. But they could not have been more off the mark. God then broke his silence, challenging Job’s very assumptions and reminding him that there was an awful lot Job did not know but had just accepted and believed by inference. Notice the beauty and detail with which God appeals to Job on the intricacies of this universe. God, in effect, said, “All right, Job. Since you only accept that which you comprehensively understand, let me toss a few questions your way.”
 
 Here are some of the questions God then asks Job:
 
-> “Who is this that obscures my plans  
-> &nbsp;&nbsp;&nbsp;&nbsp;with words without knowledge?  
-> Brace yourself like a man;  
-> &nbsp;&nbsp;&nbsp;&nbsp;I will question you,  
-> &nbsp;&nbsp;&nbsp;&nbsp;and you shall answer me.
+> “Who is this that obscures my plans\
+>     with words without knowledge?\
+> Brace yourself like a man;\
+>     I will question you,\
+>     and you shall answer me.
 >
-> “Where were you when I laid the earth’s foundation?  
-> &nbsp;&nbsp;&nbsp;&nbsp;Tell me, if you understand.  
-> Who marked off its dimensions? Surely you know!  
-> &nbsp;&nbsp;&nbsp;&nbsp;Who stretched a measuring line across it?  
-> On what were its footings set,  
-> &nbsp;&nbsp;&nbsp;&nbsp;or who laid its cornerstone …
+> “Where were you when I laid the earth’s foundation?\
+>     Tell me, if you understand.\
+> Who marked off its dimensions? Surely you know!\
+>     Who stretched a measuring line across it?\
+> On what were its footings set,\
+>     or who laid its cornerstone …
 >
-> “Who shut up the sea behind doors  
-> &nbsp;&nbsp;&nbsp;&nbsp;when it burst forth from the womb,  
-> when I made the clouds its garment  
-> &nbsp;&nbsp;&nbsp;&nbsp;and wrapped it in thick darkness,  
-> when I fixed limits for it  
-> &nbsp;&nbsp;&nbsp;&nbsp;and set its doors and bars in place,  
-> when I said, ‘This far you may come and no farther;  
-> &nbsp;&nbsp;&nbsp;&nbsp;here is where your proud waves halt’? …
+> “Who shut up the sea behind doors\
+>     when it burst forth from the womb,\
+> when I made the clouds its garment\
+>     and wrapped it in thick darkness,\
+> when I fixed limits for it\
+>     and set its doors and bars in place,\
+> when I said, ‘This far you may come and no farther;\
+>     here is where your proud waves halt’? …
 >
-> “Have you journeyed to the springs of the sea  
-> &nbsp;&nbsp;&nbsp;&nbsp;or walked in the recesses of the deep?  
-> Have the gates of death been shown to you?  
-> &nbsp;&nbsp;&nbsp;&nbsp;Have you seen the gates of the deepest darkness?  
-> Have you comprehended the vast expanses of the earth?  
-> &nbsp;&nbsp;&nbsp;&nbsp;Tell me, if you know all this. …
+> “Have you journeyed to the springs of the sea\
+>     or walked in the recesses of the deep?\
+> Have the gates of death been shown to you?\
+>     Have you seen the gates of the deepest darkness?\
+> Have you comprehended the vast expanses of the earth?\
+>     Tell me, if you know all this. …
 >
-> “Have you entered the storehouses of the snow  
-> &nbsp;&nbsp;&nbsp;&nbsp;or seen the storehouses of the hail,  
-> which I reserve for times of trouble,  
-> &nbsp;&nbsp;&nbsp;&nbsp;for days of war and battle?  
-> What is the way to the place where the lightning is dispersed,  
-> &nbsp;&nbsp;&nbsp;&nbsp;or the place where the east winds are scattered over the earth?  
-> Who cuts a channel for the torrents of rain,  
-> &nbsp;&nbsp;&nbsp;&nbsp;and a path for the thunderstorm,  
-> to water a land where no one lives,  
-> &nbsp;&nbsp;&nbsp;&nbsp;an uninhabited desert,  
-> to satisfy a desolate wasteland  
-> &nbsp;&nbsp;&nbsp;&nbsp;and make it sprout with grass?  
-> Does the rain have a father?  
-> &nbsp;&nbsp;&nbsp;&nbsp;Who fathers the drops of dew?  
-> From whose womb comes the ice?  
-> &nbsp;&nbsp;&nbsp;&nbsp;Who gives birth to the frost from the heavens  
-> when the waters become hard as stone,  
-> &nbsp;&nbsp;&nbsp;&nbsp;when the surface of the deep is frozen?
+> “Have you entered the storehouses of the snow\
+>     or seen the storehouses of the hail,\
+> which I reserve for times of trouble,\
+>     for days of war and battle?\
+> What is the way to the place where the lightning is dispersed,\
+>     or the place where the east winds are scattered over the earth?\
+> Who cuts a channel for the torrents of rain,\
+>     and a path for the thunderstorm,\
+> to water a land where no one lives,\
+>     an uninhabited desert,\
+> to satisfy a desolate wasteland\
+>     and make it sprout with grass?\
+> Does the rain have a father?\
+>     Who fathers the drops of dew?\
+> From whose womb comes the ice?\
+>     Who gives birth to the frost from the heavens\
+> when the waters become hard as stone,\
+>     when the surface of the deep is frozen?
 >
-> “Can you bind the chains of the Pleiades?  
-> &nbsp;&nbsp;&nbsp;&nbsp;Can you loosen Orion’s belt?  
-> Can you bring forth the constellations in their seasons  
-> &nbsp;&nbsp;&nbsp;&nbsp;or lead out the Bear with its cubs?  
-> Do you know the laws of the heavens?  
-> &nbsp;&nbsp;&nbsp;&nbsp;Can you set up God’s dominion over the earth?
+> “Can you bind the chains of the Pleiades?\
+>     Can you loosen Orion’s belt?\
+> Can you bring forth the constellations in their seasons\
+>     or lead out the Bear with its cubs?\
+> Do you know the laws of the heavens?\
+>     Can you set up God’s dominion over the earth?
 >
-> “Can you raise your voice to the clouds  
-> &nbsp;&nbsp;&nbsp;&nbsp;and cover yourself with a flood of water?  
-> Do you send the lightning bolts on their way?  
-> &nbsp;&nbsp;&nbsp;&nbsp;Do they report to you, ‘Here we are’?  
-> Who gives the ibis wisdom  
-> &nbsp;&nbsp;&nbsp;&nbsp;or gives the rooster understanding?  
-> Who has the wisdom to count the clouds?  
-> &nbsp;&nbsp;&nbsp;&nbsp;Who can tip over the water jars of the heavens  
-> when the dust becomes hard  
-> &nbsp;&nbsp;&nbsp;&nbsp;and the clods of earth stick together? …
+> “Can you raise your voice to the clouds\
+>     and cover yourself with a flood of water?\
+> Do you send the lightning bolts on their way?\
+>     Do they report to you, ‘Here we are’?\
+> Who gives the ibis wisdom\
+>     or gives the rooster understanding?\
+> Who has the wisdom to count the clouds?\
+>     Who can tip over the water jars of the heavens\
+> when the dust becomes hard\
+>     and the clods of earth stick together? …
 >
-> Then Job replied to the L**ord**:
+> Then Job replied to the L|*ord*:
 >
-> “I know that you can do all things;  
-> &nbsp;&nbsp;&nbsp;&nbsp;no purpose of yours can be thwarted.  
-> You asked, ‘Who is this that obscures my plans without knowledge?’  
-> &nbsp;&nbsp;&nbsp;&nbsp;Surely I spoke of things I did not understand,  
-> &nbsp;&nbsp;&nbsp;&nbsp;things too wonderful for me to know. …
+> “I know that you can do all things;\
+>     no purpose of yours can be thwarted.\
+> You asked, ‘Who is this that obscures my plans without knowledge?’\
+>     Surely I spoke of things I did not understand,\
+>     things too wonderful for me to know. …
 >
-> Therefore I despise myself  
-> &nbsp;&nbsp;&nbsp;&nbsp;and repent in dust and ashes. (Job 38:1–42:6)
+> Therefore I despise myself\
+>     and repent in dust and ashes. (Job 38:1–42:6)
 
-“In sixty-four questions,” Zacharias continues, “God presented Job with the great mysteries of this tightly knit universe, at once intelligible and mysterious. For Job, the splendor was now too great to miss. The designer who had designed the world could also bring design out of Job’s suffering. He was now willing to see the purpose for all life through the eyes of God.” Job’s prosperity was then restored to double what it had been (Job 42:10–13). While the Book of Job gives a glimpse into God’s design of the world, Job himself admits that he “spoke of things [he] did not understand, thing too wonderful for [him] to know.” Critics may dismiss this as an evasion instead of a proper explanation; however, this same scenario applies equally to naturalistic explanations of the universe, as Zacharias demonstrates:
+“In sixty-four questions,” Zacharias continues, “God presented Job with the great mysteries of this tightly knit universe, at once intelligible and mysterious. For Job, the splendor was now too great to miss. The designer who had designed the world could also bring design out of Job’s suffering. He was now willing to see the purpose for all life through the eyes of God.” Job’s prosperity was then restored to double what it had been (Job 42:10–13). While the Book of Job gives a glimpse into God’s design of the world, Job himself admits that he “spoke of things \[he\] did not understand, thing too wonderful for \[him\] to know.” Critics may dismiss this as an evasion instead of a proper explanation; however, this same scenario applies equally to naturalistic explanations of the universe, as Zacharias demonstrates:
 
 > Renowned Cambridge professor Stephen Hawking, for example, is commended for his gift in using the technical data of his expertise to explain the nature of the universe in a popular treatment. However, it does not take long for the reader to realize that the more penetrating the question, the more Hawking’s answers elude even the highly trained.
 
@@ -348,7 +348,7 @@ Secularists may try to discredit the Bible as a reliable rulebook for morality. 
 >
 > Enslavement, mass slaughter of prisoners of war, rape (strongly implied), and looting—God-approved activities! Can any thinking person hold this book up as a good source of morality? Surely we can do better.
 
-I agree that we can do better: taking this single passage out of context epitomizes the fallacies of overly literal biblical interpretations. The bigger picture must be understood. The first piece in understanding the bigger picture, as C.S. Lewis illustrates, was that God was trying demonstrate his nature to the Jews: “[God] selected one particular people and spent several centuries hammering into their heads the sort of God He was—that there was only one of Him and that He cared about right conduct. Those people were the Jews, and the Old Testament gives an account of the hammering process.” Throughout this process, God’s chosen people got to exterminate unethical populations, which may sound harsh, yet the next piece of the bigger picture was the preparation of the world for the arrival of Jesus—and a violent, corrupt world was certainly in need of this. Norman Geisler, the president of Southern Evangelical Seminary in Charlotte, North Carolina, explains God’s reasons for killing Old Testament populations that had lost their way to Lee Strobel in Strobel’s _The Case for Faith_:
+I agree that we can do better: taking this single passage out of context epitomizes the fallacies of overly literal biblical interpretations. The bigger picture must be understood. The first piece in understanding the bigger picture, as C.S. Lewis illustrates, was that God was trying demonstrate his nature to the Jews: “\[God\] selected one particular people and spent several centuries hammering into their heads the sort of God He was—that there was only one of Him and that He cared about right conduct. Those people were the Jews, and the Old Testament gives an account of the hammering process.” Throughout this process, God’s chosen people got to exterminate unethical populations, which may sound harsh, yet the next piece of the bigger picture was the preparation of the world for the arrival of Jesus—and a violent, corrupt world was certainly in need of this. Norman Geisler, the president of Southern Evangelical Seminary in Charlotte, North Carolina, explains God’s reasons for killing Old Testament populations that had lost their way to Lee Strobel in Strobel’s _The Case for Faith_:
 
 > “God’s purpose in these instances was to destroy the corrupt nation because the national structure was inherently evil, not to destroy people if they were willing to repent. Many verses indicate that God’s primary desire was to drive these evil people out of the land that they already knew had been promised for a long time to Israel. That way, Israel could come in and be relatively free from the outside corruption that could have destroyed it like a cancer. He wanted to create an environment where the Messiah could come for the benefit of millions of people through history.”
 >
@@ -368,7 +368,7 @@ Eden Chen explains how admitting one’s imperfection—conceding to being a sin
 
 > In the instant someone accepts that they are a sinner and that Jesus is Lord, they are made righteous not because of what they have, but because of what Jesus did on the Cross. That was the most simple and complete solution to the problem of how God can punish sin without crippling sinners—that is, all of us—with guilt and condemnation.
 
-“In recognizing the power of Christ over the grave,” Zacharias reasons, “we are able to see, in this tightly-knit universe in which we live, a wonderful design, morality, meaning, and hope.” Atheism, on the other hand, he bluntly repudiates: “the atheist [has] no reason for being, no morality to espouse, no meaning to life, and no hope beyond the grave.” Zacharias concludes _The Real Face of Atheism_ with a critique of atheism’s antagonistic nature:
+“In recognizing the power of Christ over the grave,” Zacharias reasons, “we are able to see, in this tightly-knit universe in which we live, a wonderful design, morality, meaning, and hope.” Atheism, on the other hand, he bluntly repudiates: “the atheist \[has\] no reason for being, no morality to espouse, no meaning to life, and no hope beyond the grave.” Zacharias concludes _The Real Face of Atheism_ with a critique of atheism’s antagonistic nature:
 
 > In this study of atheism we have seen the logical contradictions it embraces, the existential hell it creates, and the vacuous pronouncements it makes. This manifold vulnerability is what provoked the acerbic remark that atheism has a greater capacity to smell rotten eggs than to lay good ones, or to attack other systems than to defend its own.
 
@@ -384,7 +384,7 @@ To be an atheist is to completely disagree with _every_ religion, and to believe
 
 > If you are a Christian you do not have to believe that all the other religions are simply wrong all through. If you are an atheist you do have to believe that the main point in all the religions of the whole world is simply one huge mistake. If you are a Christian, you are free to think that all these religions, even the queerest ones, contain at least some hint of the truth. When I was an atheist I had to try to persuade myself that most of the human race have always been wrong about the question that mattered to them most; when I became a Christian I was able to take a more liberal view. But, of course, being a Christian does not mean thinking that where Christianity differs from other religions, Christianity is right and they are wrong. As in arithmetic—there is only one right answer to a sum, and all other answers are wrong: but some of the wrong answers are much nearer being right than others.
 
-As for which religion is ultimately correct, Ravi Zacharias argues in an interview with Lee Strobel in _The Case for Faith_ that “you can approach the issue by looking at the four fundamental questions that every religion seeks to answer: Origin, meaning, morality, and destiny. I believe that only the answers of Jesus Christ correspond to reality. There is a coherence among his answers unlike those of any other religion.” Eden Chen elaborates on this sentiment: “[A decisive factor] in my embrace of Christian faith … was my dissatisfaction with the idea of karma and many similar concepts found in Eastern religions. Getting the sort of life you deserve sounded too good to be true, and it didn’t line up with my experiences. In real life, the wicked often escape punishment, and the righteous often live with pain and suffering.” While any given religion has a plethora of apologetic literature establishing its exclusivity on truth, Paul Kalanithi contends that definitive verification, the goal of metaphysics, may be impossible, because
+As for which religion is ultimately correct, Ravi Zacharias argues in an interview with Lee Strobel in _The Case for Faith_ that “you can approach the issue by looking at the four fundamental questions that every religion seeks to answer: Origin, meaning, morality, and destiny. I believe that only the answers of Jesus Christ correspond to reality. There is a coherence among his answers unlike those of any other religion.” Eden Chen elaborates on this sentiment: “\[A decisive factor\] in my embrace of Christian faith … was my dissatisfaction with the idea of karma and many similar concepts found in Eastern religions. Getting the sort of life you deserve sounded too good to be true, and it didn’t line up with my experiences. In real life, the wicked often escape punishment, and the righteous often live with pain and suffering.” While any given religion has a plethora of apologetic literature establishing its exclusivity on truth, Paul Kalanithi contends that definitive verification, the goal of metaphysics, may be impossible, because
 
 > no one, myself included, credits revelation with any epistemic authority. We are all reasonable people—revelation is not good enough. Even if God spoke to us, we’d discount it as delusional.
 >
@@ -444,7 +444,7 @@ Critics may ask why should we trust a supposedly all-powerful God if suffering e
 
 With all the horrors still present in our modern world—war, poverty, depravity, rape, and disease, among many others—sometimes atheists make the argument that believing in God would be more palatable if there wasn’t “so much” suffering. However, defining an acceptable amount of suffering becomes entirely arbitrary, depending on who’s making the call. Kreeft explains this subjectivity to Strobel:
 
-> [It]’s like saying it’s reasonable to believe in God if six Jews die in a Holocaust, but not seven. Or sixty thousand but not sixty thousand and one, or 5,999,999, but not six million,” he said. “When you translate the general statement ‘so much’ into particular examples like that, it shows how absurd it is. There can’t be a dividing line.
+> \[It\]’s like saying it’s reasonable to believe in God if six Jews die in a Holocaust, but not seven. Or sixty thousand but not sixty thousand and one, or 5,999,999, but not six million,” he said. “When you translate the general statement ‘so much’ into particular examples like that, it shows how absurd it is. There can’t be a dividing line.
 
 As for acute suffering, let’s now revisit the Book of Job. When tragedy strikes, people are often unsure how best to react or console the one in anguish. In _Disappointment with God_, Philip Yancey describes how Christians sometimes downplay misery, offering ultimately unhelpful advice, similar to Job’s friends:
 
@@ -468,7 +468,7 @@ A [recent sermon](https://itunes.apple.com/ca/podcast/avoid-this-conversation/id
 
 While I would undoubtedly wish to be able to give a concise, helpful answer to someone suffering deep personal misfortune—such that they might be able to reply with something in the vein of “Huh. This was actually a blessing in disguise. Now I understand why this had to happen. Thanks for pointing that out to me.”—it’s rarely, if ever, that effortless. Consider what Philip Yancey writes about his suffering friend Douglas, a pseudonym for a man whose wife suffered from cancer, then he developed crippling double vision and headaches to the point that he could no longer read more than a few pages at a time after being hit by a drunk driver:
 
-> Douglas [said], “I have learned to see beyond the physical reality in this world to the spiritual reality. We tend to think, ‘Life should be fair because God is fair.’ But God is not life. And if I confuse God with the physical reality of life—by expecting constant good health, for example—then I set myself up for a crashing disappointment.”
+> Douglas \[said\], “I have learned to see beyond the physical reality in this world to the spiritual reality. We tend to think, ‘Life should be fair because God is fair.’ But God is not life. And if I confuse God with the physical reality of life—by expecting constant good health, for example—then I set myself up for a crashing disappointment.”
 >
 > “God’s existence, even his love for me does not depend on my good health. Frankly, I’ve had more time and opportunity to work on my relationship with God during my impairment than before.” …
 >
@@ -484,11 +484,11 @@ The response of ignoring God was precisely my reaction to hardships in my own li
 
 > Everyone has noticed how hard it is to turn our thoughts to God when everything is going well with us. We “have all we want” is a terrible saying when “all” does not include God. We find God an interruption. As St. Augustine says somewhere “God wants to give us something, but cannot, because our hands are full—there’s nowhere for Him to put it.” Or as a friend of mine said “we regard God as an airman regards his parachute; it’s there for emergencies but he hopes he’ll never have to use it.” Now God, who has made us, knows what we are and that our happiness lies in Him. Yet we will not seek it in Him as long as He leaves us any other resort where it can even plausibly be looked for. While what we call “our own life” remains agreeable we will not surrender it to Him. What then can God do in our interests but make “our own life” less agreeable to us, and take away the plausible sources of false happiness? It is just here, where God’s providence seems at first to be most cruel, that the Divine humility, the stooping down of the Highest, most deserves praise. We are perplexed to see misfortune falling upon decent, inoffensive, worthy people—on capable, hard-working mothers of families or diligent, thrifty, little trades-people, on those who have worked so hard, and so honestly, for their modest stock of happiness and now seem to be entering on the enjoyment of it with the fullest right. How can I say with sufficient tenderness what here needs to be said? It does not matter that I know I must become, in the eyes of every hostile reader, as it were personally responsible for all the sufferings I try to explain—just as, to this day, everyone talks as if St. Augustine _wanted_ unbaptised infants to go to Hell. But it matters enormously if I alienate anyone from the truth. Let me implore the reader to try to believe, if only for the moment, that God, who made these deserving people, may really be right when He thinks that their modest prosperity and the happiness of their children are not enough to make them blessed: that all this must fall from them in the end, and that if they have not learned to know Him they will be wretched. … The creature’s illusion of self-sufficiency must, for the creature’s sake, be shattered; and by trouble or fear of trouble on earth, by crude fear of the eternal flames, God shatters it “unmindful of His glory’s diminution”. … And this illusion of self-sufficiency may be at its strongest in some very honest, kindly, and temperate people, and on such people, therefore, misfortune must fall.
 
-Suffering is therefore necessary to faith. “We know that moral character gets formed through hardship, through overcoming obstacles, through enduring despite difficulties,” Kreeft explains to Strobel, “Courage, for example, would be impossible in a world without pain. The apostle Paul testified to this refining quality of suffering when he wrote that ‘suffering produces perseverance; perseverance, character; and character, hope’ [Romans 5:3–4].”
+Suffering is therefore necessary to faith. “We know that moral character gets formed through hardship, through overcoming obstacles, through enduring despite difficulties,” Kreeft explains to Strobel, “Courage, for example, would be impossible in a world without pain. The apostle Paul testified to this refining quality of suffering when he wrote that ‘suffering produces perseverance; perseverance, character; and character, hope’ \[Romans 5:3–4\].”
 
 The atheistic point of view, that suffering is random, doesn’t contradict the character-building nature of suffering, yet it misses the intention behind it. It’s easy to say that “hindsight is 20/20,” that overcoming obstacles understandably leads to moral and character growth, yet to demean such experiences of greater spiritual significance is to ignore the true design behind suffering,
 
-> “…that it leads to repentance,” [Kreeft explains]. “Only after suffering, only after disaster, did Old Testament Israel, do nations, do individual people turn back to God. Again, let’s face it: we learn the hard way. To quote C. S. Lewis: ‘God whispers to us in our pleasures, speaks in our conscience, but shouts in our pains. It is his megaphone to rouse a deaf world.’ And, of course, repentance leads to something wonderful—to blessedness, since God is the source of all joy and all life. The outcome is good—in fact, better than good.”
+> “…that it leads to repentance,” \[Kreeft explains\]. “Only after suffering, only after disaster, did Old Testament Israel, do nations, do individual people turn back to God. Again, let’s face it: we learn the hard way. To quote C. S. Lewis: ‘God whispers to us in our pleasures, speaks in our conscience, but shouts in our pains. It is his megaphone to rouse a deaf world.’ And, of course, repentance leads to something wonderful—to blessedness, since God is the source of all joy and all life. The outcome is good—in fact, better than good.”
 
 To say that suffering, then, is a means of coaxing—not coercing—nonbelievers to repent and also to help believers enhance their faith by trusting in God despite grievances in life is hardly a helpful justification for its existence, but there may be a certain logic to it from God’s perspective. And it _must_ be random: countless nonbelievers seem to escape worldly suffering short of death, yet if having faith eliminated suffering, literally _everyone_ would therefore have it, and we’re back to a world without suffering and thus without free will. Like C.S. Lewis, I _really_ hesitate in making this argument. Is repentance and faith really all that great? If the answer isn’t an emphatic, unequivocal, full-volume “Yes!” then the whole notion of faith honestly cannot be worthwhile. I will resume this topic of joy in faith later.
 
@@ -513,7 +513,7 @@ Alternatively, let’s look at how a _good_ spirit works, namely the Holy Spirit
 Yancey then details how this delegation involves risk. Delegates can misrepresent their supervisor, which is indeed the case with Christianity: “Slavery, the Crusades, pogroms against the Jews, colonialism, wars, the Klu Klux Klan—all these movements have claimed the sanction of Christ for their cause” (154). In _The Real Face of Atheism_, Ravi Zacharias asserts that “those who, in the name of Christ, have sought to kill in order to propagate their belief, were acting in serious contradiction to both the message and the method of the gospel.”
 The point, Yancey argues, is that the Spirit of God now resides among the people of the church, however flawed they may be: “Human beings do the work of God on earth. Or, to be strictly accurate, God does his work through us” (155). This is known as the miracle of transposition, and an obvious example of this occurs in Acts 2:4, when the disciples spoke in tongues: “All of them were filled with the Holy Spirit and began to speak in other tongues as the Spirit enabled them.” In _Transpositions, and other Addresses_, C.S. Lewis discusses speaking in tongues—that its purpose was to communicate with people that spoke different languages _in_ their native languages:
 
-> On the one hand, _glossolalia_ [speaking in tongues] has remained an intermittent “variety of religious experience” down to the present day. Every now and then we hear that in some revivalist meeting one or more of those present has burst into a torrent of what appears to be gibberish. The thing does not seem to be edifying, and all non-Christian opinion would regard it as a kind of hysteria, an involuntary discharge of nervous excitement. A good deal even of Christian opinion would explain most instances of it in exactly the same way; and I must confess that it would be very hard to believe that in all instances of it the Holy Ghost is operating. We suspect, even if we cannot be sure, that it is usually an affair of the nerves. That is one horn of the dilemma. On the other hand, we cannot as Christians shelve the story of Pentecost or deny that there, at any rate, the speaking with tongues was miraculous. For the men spoke not gibberish but languages unknown to them though known to other people present.
+> On the one hand, _glossolalia_ \[speaking in tongues\] has remained an intermittent “variety of religious experience” down to the present day. Every now and then we hear that in some revivalist meeting one or more of those present has burst into a torrent of what appears to be gibberish. The thing does not seem to be edifying, and all non-Christian opinion would regard it as a kind of hysteria, an involuntary discharge of nervous excitement. A good deal even of Christian opinion would explain most instances of it in exactly the same way; and I must confess that it would be very hard to believe that in all instances of it the Holy Ghost is operating. We suspect, even if we cannot be sure, that it is usually an affair of the nerves. That is one horn of the dilemma. On the other hand, we cannot as Christians shelve the story of Pentecost or deny that there, at any rate, the speaking with tongues was miraculous. For the men spoke not gibberish but languages unknown to them though known to other people present.
 
 I have never spoken in tongues in the form of uttering gibberish in church, nor can I admit to having an overwhelming desire to try. The purpose Lewis presents, that it was an obvious miracle with the clear intention of crossing language barriers during a few instances in biblical times certainly appears rational to me; however, this is still a divisive issue in Christianity to this day.
 
@@ -535,7 +535,7 @@ Perhaps there is something in our nature to overdo things, to get carried away, 
 
 This phenomenon can be seen in faith in a concept known as legalism, the age-old idea that rules must be followed in order to ensure salvation. In _What’s So Amazing About Grace?_, Philip Yancey describes how the Bible college he attended had a sixty-six page rulebook specifying a strict dress code, including allowable skirt lengths; banning alcohol, cigarettes, long hair and facial hair; and stringently regulating dating, among many other rules (193–194). He admits “that in many ways I am now grateful for the severity of fundamentalism, which may have kept me out of trouble” (194) but cautions about how such rules were presented: “I had the constant, pounding sense that following an external code of behavior was the only way to please God—more, to make God love me” (195). C.S. Lewis suggests a similar misunderstanding in _Mere Christianity_: “People often think of Christian morality as a kind of bargain in which God says, ‘If you keep a lot of rules I’ll reward you, and if you don’t I’ll do the other thing.’ I do not think that is the best way of looking at it.” Yancey discusses the cheap appeal of legalism:
 
-> [Legalism] represents such a powerful temptation to the church. Legalism stands like a stripper on the sidelines of faith, seducing us toward an easier way. It teases, promising some of the benefits of faith but unable to deliver what matters most. As Paul wrote to the legalists of his day, “For the kingdom of God is not a matter of eating and drinking, but of righteousness, peace and joy in the Holy Spirit.” [Romans 14:17] (209)
+> \[Legalism\] represents such a powerful temptation to the church. Legalism stands like a stripper on the sidelines of faith, seducing us toward an easier way. It teases, promising some of the benefits of faith but unable to deliver what matters most. As Paul wrote to the legalists of his day, “For the kingdom of God is not a matter of eating and drinking, but of righteousness, peace and joy in the Holy Spirit.” \[Romans 14:17\] (209)
 
 Legalism was around when the Bible was written, and it can still be found today. Taken to extremes, legalism accomplishes exactly the opposite of its intention: getting carried away in observing rules becomes an impediment to faith. There is more to faith than the outward appearance of holiness by observing rules.
 
@@ -584,15 +584,15 @@ Once I’d taken the time to properly investigate the notions of intelligent des
 
 > It seems as though science will never be able to raise the curtain on the mystery of creation. For the scientist who has lived by his faith in the power of reason, the story ends like a bad dream. He has scaled the mountains of ignorance; he is about to conquer the highest peak; as he pulls himself over the final rock, he is greeted by a band of theologians who have been sitting there for centuries. (105)
 
-Theologians then allege that the explanation for creation has been right in front of—and all around—us the whole time. We just weren’t looking for it. Kreeft explains to Strobel how to look for God in _The Case for Faith_: “The Bible says, ‘Seek and you shall find.’ [Matthew 7:7] It doesn’t say everybody will find him; it doesn’t say nobody will find him. _Some_ will find. Who? Those who seek. Those whose hearts are set on finding him and who follow the clues.” I sought—and I found. While I may not have been quite as hesitant a re-convert as C.S. Lewis—“perhaps, that night, the most dejected and reluctant convert in all England”—I delayed letting God back into my life for as long as possible, a period of time over which my inner voice’s repeated, resistant phrase “I’m just not ready yet” slowly but inescapably transitioned from a loudly echoed war-cry first to a lower-cadence sigh, then, ultimately, to silence. I accepted Jesus for the second time in my life, but in a much less naïve way than the first. Let me be quick to point out that there is absolutely nothing wrong with always having had—and grown in—faith. In many ways, it might have been preferable to skip the seven-year period of atheism and cynicism in my life. The old maxims of “learning things the hard way” or “sometimes to appreciate something you need to experience not having it” apply in full here. Yet it is through hardship that faith can mature. Seven years ago, I didn’t yet have a mature enough faith to trust in God despite the struggles in my life. To get to where my faith now is, it necessarily required going through the process of losing it, then rebuilding it, entirely from the ground up.
+Theologians then allege that the explanation for creation has been right in front of—and all around—us the whole time. We just weren’t looking for it. Kreeft explains to Strobel how to look for God in _The Case for Faith_: “The Bible says, ‘Seek and you shall find.’ \[Matthew 7:7\] It doesn’t say everybody will find him; it doesn’t say nobody will find him. _Some_ will find. Who? Those who seek. Those whose hearts are set on finding him and who follow the clues.” I sought—and I found. While I may not have been quite as hesitant a re-convert as C.S. Lewis—“perhaps, that night, the most dejected and reluctant convert in all England”—I delayed letting God back into my life for as long as possible, a period of time over which my inner voice’s repeated, resistant phrase “I’m just not ready yet” slowly but inescapably transitioned from a loudly echoed war-cry first to a lower-cadence sigh, then, ultimately, to silence. I accepted Jesus for the second time in my life, but in a much less naïve way than the first. Let me be quick to point out that there is absolutely nothing wrong with always having had—and grown in—faith. In many ways, it might have been preferable to skip the seven-year period of atheism and cynicism in my life. The old maxims of “learning things the hard way” or “sometimes to appreciate something you need to experience not having it” apply in full here. Yet it is through hardship that faith can mature. Seven years ago, I didn’t yet have a mature enough faith to trust in God despite the struggles in my life. To get to where my faith now is, it necessarily required going through the process of losing it, then rebuilding it, entirely from the ground up.
 
 The process of becoming a Christian logically takes one of two forms: a swift transformation, or a series of more gradual changes over time—or a hybrid of both in which the latter follows the former. One of the more decisive events on record is Saul’s conversion in Acts, where God spoke directly to Saul:
 
-> [Saul] fell to the ground and heard a voice say to him, “Saul, Saul, why do you persecute me?”
+> \[Saul\] fell to the ground and heard a voice say to him, “Saul, Saul, why do you persecute me?”
 >
 > “Who are you, Lord?” Saul asked.
 >
-> “I am Jesus, whom you are persecuting,” he replied. “Now get up and go into [Damascus], and you will be told what you must do.” (Acts 9:4–6)
+> “I am Jesus, whom you are persecuting,” he replied. “Now get up and go into \[Damascus\], and you will be told what you must do.” (Acts 9:4–6)
 
 Saul then made an about-face from Christian-murderer to Christian evangelist. Ravi Zacharias in _The Real Face of Atheism_ describes how Paul (formerly Saul), “who had called for the death penalty for those ‘seduced’ by the Christian message, found himself a trailblazer for the cause of Christ.” Frank Morison posits that Saul’s conversion, which resulted in his absolutely unwavering conviction in Christianity, wasn’t _only_ the result of his encounter with God on the road to Damascus in _Who Moved the Stone?_:
 
@@ -600,9 +600,9 @@ Saul then made an about-face from Christian-murderer to Christian evangelist. Ra
 >
 > You cannot explain a lifetime’s practical devotion like this by ‘atmospherics’ or providential thunderstorms or any ephemeral or hysterical experience. If it requires a ‘purple passage’ to describe how St. Paul came to believe in Christ, we may be certain that we are on the wrong track. (142–143)
 
-Morison himself was initially rather skeptical about the supernatural story of the Resurrection, believing that “[Christ’s] history rested upon very insecure foundations” (9), but, like Saul, he came to a highly intellectual belief in the Resurrection when all other natural explanations fell short:
+Morison himself was initially rather skeptical about the supernatural story of the Resurrection, believing that “\[Christ’s\] history rested upon very insecure foundations” (9), but, like Saul, he came to a highly intellectual belief in the Resurrection when all other natural explanations fell short:
 
-> [_Who Moved the Stone?_] is essentially a confession, the inner story of a man who originally set out to write one kind of book and found himself compelled by the sheer force of circumstances to write quite another.
+> \[_Who Moved the Stone?_\] is essentially a confession, the inner story of a man who originally set out to write one kind of book and found himself compelled by the sheer force of circumstances to write quite another.
 >
 > It is not that the facts themselves altered, for they are recorded imperishably in the monuments and in the pages of human history. But the interpretation to be put upon the facts underwent a change. Somehow the perspective shifted—not suddenly, as in a flash of inisght or inspiration, but slowly, almost imperceptibly, by the very stubbornness of the facts themselves. (5)
 
@@ -622,7 +622,7 @@ Christianity is not simply a means of improving one’s personality, however. It
 
 In mountain climbing, route-finding—especially in less-than-ideal conditions such as whiteouts—can be quite challenging. Getting off-route is a very real danger with the consequences of reaching a dead-end or encountering harder climbing than expected, in what is almost always a race against time. While it may be tempting to keep pushing on in the hopes that you have found an alternative route that may eventually rejoin the intended one, the better decision is almost always to backtrack to the correct route, taking the hit of lost time but thereby reducing a further risk of lost time—or worse. To commit to doing what is difficult in the short term may be the best decision in the long term, and nowhere is this more committing than in faith, as Lewis describes how absolute it must be:
 
-> [Jesus] warned people to “count the cost” before becoming Christians. “Make no mistake,” He says, “if you let me, I will make you perfect. The moment you put yourself in My hands, that is what you are in for. Nothing less, or other, than that. You have free will, and if you choose, you can push Me away. But if you do not push Me away, understand that I am going to see this job through. Whatever suffering it may cost you in your earthly life, whatever inconceivable purification it may cost you after death, whatever it costs Me, I will never rest, nor let you rest, until you are literally perfect—until my Father can say without reservation that He is well pleased with you, as He said He was well pleased with me. This I can do and will do. But I will not do anything less.”
+> \[Jesus\] warned people to “count the cost” before becoming Christians. “Make no mistake,” He says, “if you let me, I will make you perfect. The moment you put yourself in My hands, that is what you are in for. Nothing less, or other, than that. You have free will, and if you choose, you can push Me away. But if you do not push Me away, understand that I am going to see this job through. Whatever suffering it may cost you in your earthly life, whatever inconceivable purification it may cost you after death, whatever it costs Me, I will never rest, nor let you rest, until you are literally perfect—until my Father can say without reservation that He is well pleased with you, as He said He was well pleased with me. This I can do and will do. But I will not do anything less.”
 
 In so doing, Lewis explains how “handing everything over to Christ does not, of course, mean that you stop trying. … But trying in a new way, a less worried way.” I can honestly say that I am no longer worried about _anything_ in my life, including suffering and death, and not in the apathetic sense.
 
@@ -682,7 +682,7 @@ It made sense to put all of this into writing for a few reasons. First, I have a
 
 > For here’s a well-kept secret. Writing is fun. Once you have stepped past your pain, your doubts, your inner critic; once you have put to bed your excuses like sugarhopped children (“Today’s not a good day,” “I only have an hour,” “I need to clear my desk first”); once you have stopped fiddling with the font and the line spacing, stopped checking your email, the hockey results, your answering machine, and managed instead to simply step into language, the first word of the first new sentence, writing is fun. More than fun. Magical. It is two or three hours spent submerged in the flow of a process so intuitive, it appears to have its own volition. When it is over—when the day’s writing is done—you emerge refreshed, your senses sharpened, alive to the textures of life, the flow of conversation, the expression on faces and the dance of people’s gesture. Thus a manuscript becomes both refuge and tonic; a place both to flee the world, and to meet it.
 
-Many of my ideas in writing this article came spontaneously, frequently outside, over the course of a few months (it has gotten rather *pun*gent over this time). This manuscript, the longest piece I have ever written, has indeed been both refuge and tonic for me. Secondly, certain big ideas—especially one as life-altering as faith—take quite a few words to properly explore (not that this is a conclusive investigation, but it is nonetheless a start). The answers I found and am reporting here are most coherently and consistently presented in written form. A high-school english teacher once commented on my writing that I should focus on developing my ideas fully, rather than on being too concise. The over twenty-three thousand words here hopefully mean that I have achieved that to some degree!
+Many of my ideas in writing this article came spontaneously, frequently outside, over the course of a few months (it has gotten rather _pun_|gent over this time). This manuscript, the longest piece I have ever written, has indeed been both refuge and tonic for me. Secondly, certain big ideas—especially one as life-altering as faith—take quite a few words to properly explore (not that this is a conclusive investigation, but it is nonetheless a start). The answers I found and am reporting here are most coherently and consistently presented in written form. A high-school english teacher once commented on my writing that I should focus on developing my ideas fully, rather than on being too concise. The over twenty-three thousand words here hopefully mean that I have achieved that to some degree!
 
 We humans have an innate desire to create. We want our lives to have purpose and meaning. I would now argue that this is the fingerprint of a greater Creator. We revere our celebrated creators—singers, writers, directors, artists and others—so could this not be an analogy for the ultimate Creator? A pastor recently told me to be deliberate in what I choose to create—with my hands, with my mind, and with my interactions with others. This article is something I felt compelled to create. Regardless of whether or not my story has convinced you about the existence of God, do think about what you want to create in your life. Even if you think that you lack creative talent in the artistic sense, at the very least consider what you create in your interactions with others.
 
@@ -700,7 +700,7 @@ Finally, we can sit here and endlessly debate whether or not God exists, with al
 
 And I choose to follow Jesus.
 
-Russell McWhae  
+Russell McWhae\
 August 2017
 
 ## Further Reading

@@ -220,6 +220,13 @@ hr {
     margin: var(--s3) 0 !important;
 }
 
+// Matches the <hr> that mdsvex 0.x put above the footnotes list
+.footnotes {
+    margin-top: var(--s3) !important;
+    padding-top: var(--s3);
+    border-top: 1px solid var(--light-grey);
+}
+
 h1 a,
 h2 a,
 h3 a,
@@ -310,11 +317,11 @@ sup {
     white-space: nowrap;
 }
 
-.footnote-backref {
+a[role='doc-backlink'] {
     margin-left: var(--s-2);
 }
 
-article a.footnote-ref {
+article sup > a[href^='#fn-'] {
     display: inline-block;
     min-width: 1.6em;
     padding: 0.15em 0.35em;

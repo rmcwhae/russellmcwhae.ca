@@ -1,6 +1,6 @@
 ---
 title: What I Use
-layout: page
+template: page
 lede: Tools and gear I rely on for work and creative projects.
 ---
 

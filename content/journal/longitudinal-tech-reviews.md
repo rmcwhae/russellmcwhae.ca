@@ -63,7 +63,7 @@ After some initial uncertainty about its _raison d’être_—remember the $10k 
 
 Starting out by running three to five kilometers at a time, I worked my way up to running 10 kilometers without stopping. After a few months I achieved my fastest-ever 10k at a pace of 4:57/km. Modest, but strong enough for a lifelong non-runner.
 
-The Apple Watch can estimate your VO2 max. At the height of my city running, my estimated VO2 max was 50.3 [mL/(kg•minute)]. Since moving to Revelstoke, it has hovered around 46–48, but that may be due to changing motivations (see [Equilibrium](/journal/equilibrium)). At times, I have obsessed over this number, feeling crushed when it drops unexpectedly, like a rookie stock trader lacking emotional control as their trade goes against them. Now I check it infrequently.
+The Apple Watch can estimate your VO2 max. At the height of my city running, my estimated VO2 max was 50.3 \[mL/(kg•minute)\]. Since moving to Revelstoke, it has hovered around 46–48, but that may be due to changing motivations (see [Equilibrium](/journal/equilibrium)). At times, I have obsessed over this number, feeling crushed when it drops unexpectedly, like a rookie stock trader lacking emotional control as their trade goes against them. Now I check it infrequently.
 
 As previously mentioned, I could connect my AirPods and listen to podcasts directly from my Apple Watch, all without my phone. In practice, though, watch-based podcasts did not work as well as I’d hoped. I gave up on podcast syncing after starting a few runs only to find that the episode I’d hoped to listen to was not in fact downloaded.
 

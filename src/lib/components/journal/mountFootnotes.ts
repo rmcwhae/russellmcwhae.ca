@@ -14,7 +14,7 @@ const clamp = (min: number, value: number, max: number) =>
  */
 export function mountFootnotes(root: Element): { destroy: () => void } {
     const refs = root.querySelectorAll<HTMLAnchorElement>(
-        'a.footnote-ref[href^="#"]'
+        'a[role="doc-noteref"][href^="#"]'
     )
     if (!refs.length || !('togglePopover' in window.HTMLElement.prototype)) {
         return { destroy() {} }
@@ -91,7 +91,7 @@ export function mountFootnotes(root: Element): { destroy: () => void } {
         for (const node of definition.childNodes) {
             body.append(node.cloneNode(true))
         }
-        body.querySelector('.footnote-backref')?.remove()
+        body.querySelector('[role="doc-backlink"]')?.remove()
         popover.append(body)
         document.body.append(popover)
 
@@ -160,7 +160,7 @@ export function mountFootnotes(root: Element): { destroy: () => void } {
             ref.removeEventListener('pointerdown', onPointerDown)
             ref.removeEventListener('click', onClick)
             ref.removeEventListener('keydown', onRefKeydown)
-            ref.removeAttribute('role')
+            ref.setAttribute('role', 'doc-noteref')
             ref.removeAttribute('aria-controls')
             ref.removeAttribute('aria-expanded')
             popover.remove()

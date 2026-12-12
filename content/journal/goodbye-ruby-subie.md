@@ -8,7 +8,7 @@ category: Reflection
 ---
 
 <script>
-  import Image from 'svimg/Image.svelte'
+    import Image from 'svimg/Image.svelte'
 </script>
 
 <Image src="/journal-images/ruby.jpg" alt="Ruby, my 2006 Subaru Legacy GT" />
@@ -21,7 +21,7 @@ Today I bid a bittersweet farewell to my beloved Subaru, Ruby, of the last 7.5 y
 
 When I first bought Ruby way back in 2013, I’d been driving a Mazda 3 but was finding it inadequate for winter highway driving. In order to handle such sketchy driving conditions, I wanted an all-wheel drive station wagon with a manual transmission, and, preferably, a powerful engine. With such criteria dialed into Kijiji (popular for used cars in Calgary), Ruby appeared—and I pounced. The minute I saw her red exterior, black interior, and outrageous gold rims (with the summer tires), I knew this was to become my car.
 
-Fast forward to 2021, and a surprising number of people were still interested in Ruby even with her broken engine as she is a bit of a unicorn. The GT trim level incorporated the faster 2.5 L, 250 hp turbocharged engine of Subaru’s high-performing STI in the unassuming, practical station-wagon body of the Legacy. (A co-worker commented that the car was “so [me]: unassuming on the outside, yet so sneakily capable of high performance.” Touché.) It was thus a factory sleeper that those in the know could identify by its badge or functional hood scoop. You can no longer buy a turbocharged Subaru wagon in North America—let alone one with a manual transmission—hence why I held onto her for so long.
+Fast forward to 2021, and a surprising number of people were still interested in Ruby even with her broken engine as she is a bit of a unicorn. The GT trim level incorporated the faster 2.5 L, 250 hp turbocharged engine of Subaru’s high-performing STI in the unassuming, practical station-wagon body of the Legacy. (A co-worker commented that the car was “so \[me\]: unassuming on the outside, yet so sneakily capable of high performance.” Touché.) It was thus a factory sleeper that those in the know could identify by its badge or functional hood scoop. You can no longer buy a turbocharged Subaru wagon in North America—let alone one with a manual transmission—hence why I held onto her for so long.
 
 With such a powerful engine, Ruby was stupidly fun to drive. Ask anyone who got to witness one of my infamous fifth-to-third-double-downshift-and-floor-it highway passes or frozen-parking-lot donuts and skids. In almost eight years, such vehicle antics never got old. Rather than being a chore, driving was way too much fun. Boys with toys, I guess. Interestingly, I was never pulled over for speeding in Ruby—you can still have fun while following the rules. The only speeding fines I received were a few questionable photo-radar violations, which I contested and got reduced. I’ll make the case that having extra power on demand (minus a few seconds of turbo lag) can actually enhance safety as it gives you one more tool in your defensive-driving toolkit: get your passes over with rather than lurking in the oncoming-traffic lane, or use your speed and traction to get out of harm’s way if someone is uncontrollably sliding towards you. Subaru’s signature all-wheel drive worked brilliantly and not once did the car get stuck in snow-filled ski parking lots (at least in the snow-deprived Rockies).
 
@@ -37,7 +37,7 @@ A car can be both a means of getting places but also a place unto itself. Ruby�
 
 I have had my fun ripping around in Ruby as an Albertan; alas, the time has come to get something newer. As I now live in a small town with only a Ford dealer, it no longer makes sense to keep maintaining an older import. I hope that in your new life, Ruby, you will be able to continue the, uh, legacy (you knew this pun was coming). The hunt for my next vehicle is on. It will involve ground clearance, a more efficient engine, and—one of the most requested features lacking in Ruby—cupholders!
 
-Goodbye Ruby Subie  
-Who could hang a name on you? (I did, for the last 7.5 years)  
-When you change with every new day (usually by depreciating)  
+Goodbye Ruby Subie\
+Who could hang a name on you? (I did, for the last 7.5 years)\
+When you change with every new day (usually by depreciating)\
 Still I’m gonna miss you.

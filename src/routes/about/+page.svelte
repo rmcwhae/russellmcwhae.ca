@@ -77,10 +77,11 @@
                         href="https://prism.ucalgary.ca/handle/1880/109915"
                         rel="noopener noreferrer nofollow"
                         target="_blank"
-                        >Intercellular Gap Junction Communication in the Bovine
-                        Annulus Fibrosus</a
-                    >,” investigated cell-cell signalling in the intervertebral
-                    disc.
+                    >
+                        Intercellular Gap Junction Communication in the Bovine
+                        Annulus Fibrosus
+                    </a>,” investigated cell-cell signalling in the
+                    intervertebral disc.
                 </p>
                 <p>
                     After years of career uncertainty, I decided to embrace my
@@ -88,8 +89,10 @@
                     development boot camp in 2019 (see <a
                         href={resolve('/journal/[slug]', {
                             slug: 'my-journey-into-tech',
-                        })}>My Journey into Tech</a
-                    >). That high-school hobby has since become my full-time
+                        })}
+                    >
+                        My Journey into Tech
+                    </a>). That high-school hobby has since become my full-time
                     career—and one I truly enjoy. Technology combines many of
                     the things that have always appealed to me: logical
                     problem-solving, visual design, and the satisfaction of
@@ -102,13 +105,17 @@
                     <a
                         href={resolve('/journal/[slug]', {
                             slug: 'a-new-chapter',
-                        })}>A New Chapter</a
-                    >, and
+                        })}
+                    >
+                        A New Chapter
+                    </a>, and
                     <a
                         href={resolve('/journal/[slug]', {
                             slug: '11-months-later',
-                        })}>11 Months Later</a
-                    >.) In 2025, I moved farther west to the coast of British
+                        })}
+                    >
+                        11 Months Later
+                    </a>.) In 2025, I moved farther west to the coast of British
                     Columbia.
                 </p>
                 <p>

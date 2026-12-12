@@ -8,8 +8,8 @@ category: Tech
 ---
 
 <script>
-  import Image from 'svimg/Image.svelte'
-  import Caption from '#lib/components/images/Caption.svelte'
+    import Image from 'svimg/Image.svelte'
+    import Caption from '#lib/components/images/Caption.svelte'
 </script>
 
 Recently, I got to experience one of tech’s truisms while upgrading my project PC: “We overestimate how much progress we can make in a year, and underestimate how much we can make in a decade” (via [Daring Fireball](https://daringfireball.net/linked/2023/02/20/camera-phone-progress)).
@@ -36,7 +36,7 @@ While I could pay top dollar for brand-new hardware, that would defeat the visio
 
 Intel’s latest processors, the thirteenth-generation Core series, arrived in early January. While a ten-year-ten-generation upgrade would make for a slick post title, I opted for a slightly cheaper ($144.99 CAD) twelfth-generation processor, the Core i3-12100F. The newer Core i3-13100F was negligibly faster for twenty extra dollars ($164.99) and may have been tricky to boot without a BIOS update.
 
-For a motherboard, I went with the ASRock B660M-ITX/AC, and populated it with 16 GB of DDR4 RAM, and a 1 TB Western Digital WD_BLACK SN770 M.2 SSD. Unlike my previous ATX motherboard, almost every slot and input was connected in this build—there is something satisfying about using only what you need, and little else. These are all practical parts without gimmicky RGB.
+For a motherboard, I went with the ASRock B660M-ITX/AC, and populated it with 16 GB of DDR4 RAM, and a 1 TB Western Digital WD\_BLACK SN770 M.2 SSD. Unlike my previous ATX motherboard, almost every slot and input was connected in this build—there is something satisfying about using only what you need, and little else. These are all practical parts without gimmicky RGB.
 
 To house these components, I wanted a small-form-factor case. The smallest mini-ITX cases require premium small-form-factor (SFX) power supplies (usually pricey) and can limit your size of GPU. It’s subjective, but I prefer vertical cases over horizontal ones (like the Cooler Master NR200P), so I ended up buying the well-reviewed NXZT H1 (v2) on sale for $269.99 (down from $569.99). It’s terrific value for the cost: a well-engineered mini case, a 600W SFX power supply (with pre-routed cables!), and an all-in-one liquid cooler for under $300 (before tax and shipping).
 
@@ -46,8 +46,8 @@ I’ve tried to represent both Team Red (AMD) and Team Green (NVIDIA) equally ov
 
 With all the components acquired, it was build time. This was a smooth process, thanks to NZXT’s pre-routed cables, taking maybe an hour working carefully. Note that the case fans ran full blast until installing the NZXT CAM software in Windows.
 
-<Caption text='The completed build.'>
-<Image src="/journal-images/nzxt.jpg" alt="The completed build." />
+<Caption text="The completed build.">
+    <Image src="/journal-images/nzxt.jpg" alt="The completed build." />
 </Caption>
 
 The next step was testing. The biggest improvement I first noticed was the decrease in fan noise. Launching a CPU or GPU benchmark—which would cause my old PC to sound like a jet-engine spooling—are virtually indistinguishable from idle in this new machine. Terrific!
