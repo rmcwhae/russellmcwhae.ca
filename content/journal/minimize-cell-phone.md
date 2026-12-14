@@ -8,8 +8,8 @@ category: Tech
 ---
 
 <script>
-  import Image from 'svimg/Image.svelte'
-  import Caption from '#lib/components/images/Caption.svelte'
+    import Image from 'svimg/Image.svelte'
+    import Caption from '#lib/components/images/Caption.svelte'
 </script>
 
 ## Introduction
@@ -38,11 +38,16 @@ Enabling automatic top-ups on your credit card (which is a good idea anyway so t
 
 Three years later, my average monthly phone bill is $22.43. The following table shows the breakdown, including when minute and data booster add-ons were purchased:
 
-<Caption text="Koodo prepaid plan cost over 37 months. Yes, I made a spreadsheet. All amounts $CAD.">
-<Image src="/journal-images/koodo-prepaid.png" alt="Koodo prepaid plan cost over 37 months. Yes, I made a spreadsheet. All amounts $CAD." />
+<Caption
+    text="Koodo prepaid plan cost over 37 months. Yes, I made a spreadsheet. All amounts $CAD."
+>
+    <Image
+        src="/journal-images/koodo-prepaid.png"
+        alt="Koodo prepaid plan cost over 37 months. Yes, I made a spreadsheet. All amounts $CAD."
+    />
 </Caption>
 
-In May 2019, Koodo updated prepaid base plans to include 250 MB of data/month. Given my ability to spread 1 GB of data over five months (~200 MB/month), this effectively eliminated my need to purchase data booster add-ons ever again.
+In May 2019, Koodo updated prepaid base plans to include 250 MB of data/month. Given my ability to spread 1 GB of data over five months (\~200 MB/month), this effectively eliminated my need to purchase data booster add-ons ever again.
 
 Furthermore, in August 2019, Koodo changed automatic monthly top-ups to charge only the amount owed, not the full fixed-plan monthly cost of $15. As such, my August phone bill came to $7.88 thanks to the accumulation of the $1.50 credits of the automatic top-ups. Under eight dollars!
 
@@ -73,7 +78,7 @@ Here are a few more ideas you can try to minimize your data consumption and phon
 
 That we use our phones and other electronic devices too much is assuredly a prevalent issue in our society today, one worthy of an equally lengthy essay or even a book. Let’s take a brief (I promise) step back from phones and examine the bigger picture: technology, while a wonderful tool, can have harmful effects when incorrectly used. Its ability to distract is quite unparalleled.
 
-Even before cell phones, the dangers of constant distraction were illuminated. Neil Postman, in the oft-cited foreword to his prescient 1985 book, [_Amusing Ourselves to Death: Public Discourse in the Age of Show Business_](https://en.wikipedia.org/wiki/Amusing_Ourselves_to_Death)**_,_** warned about the pitfalls of such pleasure-inducing distractions:
+Even before cell phones, the dangers of constant distraction were illuminated. Neil Postman, in the oft-cited foreword to his prescient 1985 book, [_Amusing Ourselves to Death: Public Discourse in the Age of Show Business_](https://en.wikipedia.org/wiki/Amusing_Ourselves_to_Death)*_,_* warned about the pitfalls of such pleasure-inducing distractions:
 
 > What Orwell feared were those who would ban books. What Huxley feared was that there would be no reason to ban a book, for there would be no one who wanted to read one. Orwell feared those who would deprive us of information. Huxley feared those who would give us so much that we would be reduced to passivity and egoism. Orwell feared that the truth would be concealed from us. Huxley feared the truth would be drowned in a sea of irrelevance. Orwell feared we would become a captive culture. Huxley feared we would become a trivial culture, preoccupied with some equivalent of the feelies, the orgy porgy, and the centrifugal bumblepuppy. As Huxley remarked in _Brave New World Revisited_, the civil libertarians and rationalists who are ever on the alert to oppose tyranny “failed to take into account man’s almost infinite appetite for distractions.” In _1984_, Huxley added, people are controlled by inflicting pain. In _Brave New World_, they are controlled by inflicting pleasure. In short, Orwell feared that what we hate will ruin us. Huxley feared that what we love will ruin us.
 >
@@ -89,9 +94,9 @@ As I stated earlier, it is wonderfully liberating to be less attached to my phon
 
 An effective way to minimize your cell-phone bill in Canada (and anywhere, really) is by reducing your data consumption. Minimize your data use both in small ways, such as employing data-conservation techniques; and in substantial ways, such as reframing your relationship to technology by using your phone less. Couple these notions with a prepaid plan and you’ll be able to get your monthly phone bill as low as reasonably practicable while perhaps also enjoying some newfound liberty from your device.
 
-**UPDATE March 9, 2021**: I finally upgraded my ancient iPhone 6—with a cracked screen held together by superglue—to a used, unlocked iPhone XR in December 2019. Hopefully, this one will last five years as well. The plan stayed the same, so my monthly bill has dropped to $22.11/month, averaged over the last 4.5 years. Let the savings continue!
+*UPDATE March 9, 2021*: I finally upgraded my ancient iPhone 6—with a cracked screen held together by superglue—to a used, unlocked iPhone XR in December 2019. Hopefully, this one will last five years as well. The plan stayed the same, so my monthly bill has dropped to $22.11/month, averaged over the last 4.5 years. Let the savings continue!
 
-**UPDATE August 22, 2021**: I built an automated scraper ([Github repo](https://github.com/rmcwhae/koodo-prepaid-promo-scraper)) to check for promotions on Koodo’s web page and email me the results. Also, my monthly average phone bill is now $21.44.
+*UPDATE August 22, 2021*: I built an automated scraper ([Github repo](https://github.com/rmcwhae/koodo-prepaid-promo-scraper)) to check for promotions on Koodo’s web page and email me the results. Also, my monthly average phone bill is now $21.44.
 
 ## References
 

@@ -205,7 +205,7 @@ test.describe('Journal Page', () => {
 
             await expect(page.locator('.footnotes')).toBeHidden()
 
-            const refs = page.locator('a.footnote-ref')
+            const refs = page.locator('sup > a[href^="#fn-"]')
             const count = await refs.count()
             expect(count).toBeGreaterThan(0)
 
@@ -267,7 +267,7 @@ test.describe('Journal Page', () => {
 
         await expect(page.locator('.footnotes')).toBeHidden()
 
-        const ref = page.locator('a.footnote-ref').first()
+        const ref = page.locator('sup > a[href^="#fn-"]').first()
         await ref.evaluate((el) => {
             const { top } = el.getBoundingClientRect()
             window.scrollBy({

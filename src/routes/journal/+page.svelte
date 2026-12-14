@@ -38,9 +38,9 @@
                 <span class="nowrap">of 2025.</span>
             </p>
             <p>
-                <a class="text-link" href={resolve('/reading-list')}
-                    >Reading list</a
-                >
+                <a class="text-link" href={resolve('/reading-list')}>
+                    Reading list
+                </a>
             </p>
         </div>
         <LinkList heading="Start here" items={starters} />

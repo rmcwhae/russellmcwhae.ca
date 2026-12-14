@@ -43,7 +43,7 @@ The mountains were calling, and so I went.
 
 ---
 
-**1:21 PM, March 21, 2014**  
+*1:21 PM, March 21, 2014*\
 On a guided trip to [Mistaya Lodge](/events/Mistaya_March-2014), we toured up to a col that overlooked the northern part of the Wapta Icefield. Mistaya, way up the Blaeberry valley and accessed by helicopter from Golden, is actually fairly close to Bow Hut, where I’d just done the mountaineering course. I took a photo of the vista, where a guide said you could see Peyto Hut. Not knowing exactly where to look—a metal-hut needle in an expansive snow-covered alpine haystack—I gave up searching and stashed my camera.
 
 At the end of the ski week, the guides presented us with two options for the final day: to ski up and over the same col, then traverse across a glacier to exit via Peyto Lake to a waiting shuttle, or to ski a final day near the lodge then fly out back to Golden. I opted for the second choice but was nonetheless intrigued by the idea of traversing glaciers on skis in winter—still beyond my skill set but gradually coming into range.
@@ -52,7 +52,7 @@ A few years later, some friends and I undertook a self-guided traverse of the Wa
 
 ---
 
-**9:00 AM, April 29, 2017**  
+*9:00 AM, April 29, 2017*\
 In terrible weather, three ski partners and I set out on the [Spearhead traverse](/events/Spearhead_May-2017). The route starts at the top of Blackcomb ski resort then loops clockwise around to Whistler. It typically takes two to four days, so we brought food for four days given that a break in the weather was still a few days out. You have to purchase a one-time lift ticket to get up Blackcomb, and guest services had us open our packs to see our avalanche safety gear before selling us these tickets. I’m sure more than enough people have gotten into trouble on the Spearhead over the years.
 
 Topping out on the Glacier Express quad chair, the final Showcase T-bar takes you to the entrance of the Blackcomb glacier, the start of the traverse. Only that today, given the storm, the T-bar was not running. Unfazed by this, we skinned up by the T-bar, a nice handrail, and entered the ping-pong ball that is an alpine glacier in a whiteout. It was windy too, but at least the spring snowfall rate wasn’t that of a typical midwinter low-pressure system hammering the coast (and causing elevated avalanche danger).
@@ -85,7 +85,7 @@ The next morning, day four, dawned bluebird, and we finished the trip.
 
 ---
 
-**12:00 PM, February 23, 2019**  
+*12:00 PM, February 23, 2019*\
 In six years and over 150 days of backcountry skiing, I triggered my first avalanche.
 
 Two friends and I were ascending the broad, south-facing summit ridge of Cirque Peak. Our intention was to ski [Cirque North Couloir](/events/Cirque-Peak-North-Couloir_February-2019) (note the chunks of avalanche debris behind the skier in the first photo), a classic Rockies ski-descent that is frequently attempted in ski-guide exams.
@@ -108,7 +108,7 @@ We finished the day without further incident. In over 250 ski days now, this is 
 
 ---
 
-**9:00 AM, April 18, 2019**  
+*9:00 AM, April 18, 2019*\
 Conditions were not looking good. It was day three of our attempt on Bugaboos to Rogers, a classic ski traverse that usually takes eight to ten days.
 
 The first two days had gone well enough. The only mishap on day one had been having to backtrack uphill a bit after a potential shortcut down a convexity on a glacier proved too heavily crevassed for safe travel. Camp that night had been a beautiful spot further along this glacier.
@@ -147,7 +147,7 @@ In my early days of ski touring, there was a strong forward bias in my ski goals
 
 In my twenties, I was largely unconcerned by what I considered at the time to be uninteresting adult pursuits: careers, mortgages, and starting families. There was still _plenty_ of time to worry about those later. Turning 30, I [described myself as a](/journal/30-going-on-13) “now-thirty-year-old man-child who has found exactly nothing better to do with his life than to play outside.” (Also, if you liked the outdoor adventures described here, check out that essay for more of the same.)
 
-But now it is later. For perhaps the first time in my life, I have found professional work that I enjoy, am good at, and is lucrative. It’s a trifecta that eluded me for many years. In my engineering career, skiing was always the escape from urban working reality, and now, in a way, has become my reality. Could this be a case of too much of a good thing? I’ve met a few ski guides, some now starting families, who have largely abandoned recreational ski touring. One remarked that he had “skied more than enough powder for the rest of [his] life.”
+But now it is later. For perhaps the first time in my life, I have found professional work that I enjoy, am good at, and is lucrative. It’s a trifecta that eluded me for many years. In my engineering career, skiing was always the escape from urban working reality, and now, in a way, has become my reality. Could this be a case of too much of a good thing? I’ve met a few ski guides, some now starting families, who have largely abandoned recreational ski touring. One remarked that he had “skied more than enough powder for the rest of \[his\] life.”
 
 Is there more to life than outdoor pursuits? Perhaps the question is not how long to pursue such passions but instead how to balance them with everything else. To explore this idea, let’s now turn to my favourite source of philosophical inspiration: literature.
 

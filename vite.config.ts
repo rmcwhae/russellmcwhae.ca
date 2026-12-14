@@ -12,10 +12,9 @@ const config: UserConfig = {
         noExternal: [],
     },
     plugins: [
+        mdsvex(mdsvexConfig),
         sveltekit({
-            extensions: ['.svelte', ...mdsvexConfig.extensions],
             preprocess: [
-                mdsvex(mdsvexConfig as unknown as Parameters<typeof mdsvex>[0]),
                 imagePreprocessor({
                     inputDir: 'static',
                     outputDir: 'static/g',

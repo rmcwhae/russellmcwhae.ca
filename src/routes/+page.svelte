@@ -112,14 +112,15 @@
                         />
                         {#if image.customMetadata?.caption}
                             <figcaption class="caption">
-                                <span class="index"
-                                    >{String(i + 1).padStart(2, '0')}</span
-                                >
+                                <span class="index">
+                                    {String(i + 1).padStart(2, '0')}
+                                </span>
                                 <span
                                     class="caption-text media-caption"
                                     class:media-caption-lg={i === 0}
-                                    >{image.customMetadata.caption}</span
                                 >
+                                    {image.customMetadata.caption}
+                                </span>
                             </figcaption>
                         {/if}
                     </figure>
@@ -149,11 +150,9 @@
                         {#each recentPosts as post (post.href)}
                             <article class="recent-entry">
                                 <h3 class="recent-title title-sm">
-                                    <a href={resolve(post.href)}
-                                        ><NoWrapLastTwoWords
-                                            text={post.title}
-                                        /></a
-                                    >
+                                    <a href={resolve(post.href)}>
+                                        <NoWrapLastTwoWords text={post.title} />
+                                    </a>
                                 </h3>
                                 {#if post.description}
                                     <p>
@@ -216,8 +215,9 @@
                                     href={latestBook.url}
                                     target="_blank"
                                     rel="noopener noreferrer"
-                                    >{latestBook.title}</a
                                 >
+                                    {latestBook.title}
+                                </a>
                                 <!-- eslint-enable svelte/no-navigation-without-resolve -->
                             {:else}
                                 {latestBook.title}

@@ -213,8 +213,9 @@
                         ? 'location'
                         : undefined}
                     onclick={closeOnClick ? handleLinkClick : undefined}
-                    >{heading.title}</a
                 >
+                    {heading.title}
+                </a>
             </li>
         {/each}
     </ul>
@@ -318,8 +319,9 @@
                 type="button"
                 aria-label="Close table of contents"
                 onclick={closeDrawer}
-                ><span aria-hidden="true">&times;</span></button
             >
+                <span aria-hidden="true">&times;</span>
+            </button>
         </div>
         <nav class="toc" aria-label="Table of contents">
             {@render headingList(true)}
