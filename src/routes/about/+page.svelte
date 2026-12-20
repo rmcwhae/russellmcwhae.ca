@@ -165,6 +165,12 @@
                         title: 'What I use',
                         description: 'Tools used in my work.',
                     },
+                    {
+                        href: 'https://2021.russellmcwhae.ca',
+                        title: 'Previous website',
+                        description: 'This site as it looked before the LLM era.',
+                        external: true,
+                    },
                 ]}
             />
         </aside>

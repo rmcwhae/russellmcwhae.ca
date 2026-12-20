@@ -13,6 +13,8 @@ category: Tech
     import Caption from '#lib/components/images/Caption.svelte'
 </script>
 
+_Note: This post describes the 2021 version of this website, which has since been redesigned. That build is preserved as a static archive at [2021.russellmcwhae.ca](https://2021.russellmcwhae.ca)._
+
 ## Introduction
 
 Though still in beta, [SvelteKit](https://kit.svelte.dev/) is a very promising front-end framework. Its support for Markdown preprocessing, static website building, and its ability to compile into native JavaScript (with no external libraries to download) make it an ideal tool for a variety of web projects, especially relatively simple websites such as this one.
