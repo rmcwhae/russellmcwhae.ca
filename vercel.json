@@ -1,5 +1,14 @@
 {
-    "regions": ["pdx1"],
-    "buildCommand": "pnpm run build",
-    "framework": "sveltekit"
+    "framework": null,
+    "headers": [
+        {
+            "source": "/(.*)",
+            "headers": [
+                {
+                    "key": "X-Robots-Tag",
+                    "value": "noindex"
+                }
+            ]
+        }
+    ]
 }

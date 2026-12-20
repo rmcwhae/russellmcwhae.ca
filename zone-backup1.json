@@ -1,0 +1,90 @@
+{
+    "ResourceRecordSets": [
+        {
+            "Name": "russellmcwhae.com.",
+            "Type": "A",
+            "AliasTarget": {
+                "HostedZoneId": "Z2FDTNDATAQYW2",
+                "DNSName": "d12r8itj78rtw6.cloudfront.net.",
+                "EvaluateTargetHealth": false
+            }
+        },
+        {
+            "Name": "russellmcwhae.com.",
+            "Type": "NS",
+            "TTL": 172800,
+            "ResourceRecords": [
+                {
+                    "Value": "ns-328.awsdns-41.com."
+                },
+                {
+                    "Value": "ns-707.awsdns-24.net."
+                },
+                {
+                    "Value": "ns-1603.awsdns-08.co.uk."
+                },
+                {
+                    "Value": "ns-1123.awsdns-12.org."
+                }
+            ]
+        },
+        {
+            "Name": "russellmcwhae.com.",
+            "Type": "SOA",
+            "TTL": 900,
+            "ResourceRecords": [
+                {
+                    "Value": "ns-328.awsdns-41.com. awsdns-hostmaster.amazon.com. 1 7200 900 1209600 86400"
+                }
+            ]
+        },
+        {
+            "Name": "_f7da1adcd692a97b913829d54259bb53.russellmcwhae.com.",
+            "Type": "CNAME",
+            "TTL": 300,
+            "ResourceRecords": [
+                {
+                    "Value": "_aabece65738439a8c7c9eb8d1886b342.bxmgrlxjqk.acm-validations.aws."
+                }
+            ]
+        },
+        {
+            "Name": "test.russellmcwhae.com.",
+            "Type": "NS",
+            "TTL": 300,
+            "ResourceRecords": [
+                {
+                    "Value": "ns-1930.awsdns-49.co.uk"
+                },
+                {
+                    "Value": "ns-127.awsdns-15.com"
+                },
+                {
+                    "Value": "ns-1356.awsdns-41.org"
+                },
+                {
+                    "Value": "ns-1000.awsdns-61.net"
+                }
+            ]
+        },
+        {
+            "Name": "www.russellmcwhae.com.",
+            "Type": "A",
+            "AliasTarget": {
+                "HostedZoneId": "Z2FDTNDATAQYW2",
+                "DNSName": "d2lapixdjep4q3.cloudfront.net.",
+                "EvaluateTargetHealth": false
+            }
+        },
+        {
+            "Name": "_eb076bf57b532f98b9fca409b584b432.www.russellmcwhae.com.",
+            "Type": "CNAME",
+            "TTL": 300,
+            "ResourceRecords": [
+                {
+                    "Value": "_2162c9a893ed7ef8806fa98f19e76216.bxmgrlxjqk.acm-validations.aws."
+                }
+            ]
+        }
+    ]
+}

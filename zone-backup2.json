@@ -1,0 +1,47 @@
+{
+    "ResourceRecordSets": [
+        {
+            "Name": "russellmcwhae.ca.",
+            "Type": "NS",
+            "TTL": 172800,
+            "ResourceRecords": [
+                {
+                    "Value": "ns1.vercel-dns.com"
+                },
+                {
+                    "Value": "ns2.vercel-dns.com"
+                }
+            ]
+        },
+        {
+            "Name": "russellmcwhae.ca.",
+            "Type": "SOA",
+            "TTL": 900,
+            "ResourceRecords": [
+                {
+                    "Value": "ns-538.awsdns-03.net. awsdns-hostmaster.amazon.com. 1 7200 900 1209600 86400"
+                }
+            ]
+        },
+        {
+            "Name": "\\100.russellmcwhae.ca.",
+            "Type": "A",
+            "TTL": 300,
+            "ResourceRecords": [
+                {
+                    "Value": "76.76.21.21"
+                }
+            ]
+        },
+        {
+            "Name": "www.russellmcwhae.ca.",
+            "Type": "CNAME",
+            "TTL": 300,
+            "ResourceRecords": [
+                {
+                    "Value": "cname.vercel-dns.com"
+                }
+            ]
+        }
+    ]
+}

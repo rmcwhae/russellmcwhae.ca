@@ -12,7 +12,7 @@
     } = $props()
 
     const base = 'Russell’s Portfolio'
-    const img = 'https://russellmcwhae.ca/opengraph.png'
+    const img = 'https://2021.russellmcwhae.ca/opengraph.png'
 
     let pageTitle = $derived(title ? base + ' » ' + title : base)
 </script>
@@ -25,6 +25,6 @@
     <meta property="og:description" content={description} />
     <meta
         name="robots"
-        content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
+        content="noindex, nofollow"
     />
 </svelte:head>

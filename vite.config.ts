@@ -1,4 +1,4 @@
-import adapter from '@sveltejs/adapter-vercel'
+import adapter from '@sveltejs/adapter-static'
 import type { Config } from '@sveltejs/kit'
 import { vitePreprocess } from '@sveltejs/vite-plugin-svelte'
 import { mdsvex } from 'mdsvex'
@@ -29,7 +29,12 @@ const config: UserConfig = {
                 }),
                 vitePreprocess(),
             ] as Config['preprocess'],
-            adapter: adapter(),
+            adapter: adapter({
+                pages: 'build',
+                assets: 'build',
+                fallback: '404.html',
+                strict: true,
+            }),
         }),
     ],
 }
