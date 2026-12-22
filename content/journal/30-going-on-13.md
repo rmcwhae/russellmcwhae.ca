@@ -9,7 +9,7 @@ category: Outdoor
 
 ## Introduction
 
-**7:30 PM, July 27, 2013**  
+*7:30 PM, July 27, 2013*\
 The decision to bail had been made; now we had to execute it.
 
 We had been on the go since 3:30 that morning and were running out of time. The four of us that remained were high on the ninth sub-peak of Mount Rundle, which has 11 such summits, and now needed to get down the roughly 1600 vertical metres to the valley bottom, where the easy Goat Creek trail would take us back to Banff.
@@ -20,9 +20,9 @@ With the sun still relatively high in the broken-cloud-covered sky, we started d
 
 ---
 
-_In the days of my youth, I was told what it means to be a man  
-And now I’ve reached that age, I’ve tried to do all those things the best I can  
-No matter how I try, I find my way into the same old jam_  
+_In the days of my youth, I was told what it means to be a man\
+And now I’ve reached that age, I’ve tried to do all those things the best I can\
+No matter how I try, I find my way into the same old jam_\
 —Led Zeppelin, _Good Times Bad Times_
 
 Thirty years ago today, I was born in Halifax, Nova Scotia, two minutes before six o’clock in the morning, in a blizzard.
@@ -116,7 +116,7 @@ While we can’t all become monks here, there are a few small things that can be
 >
 > And the effects are surprising: if you can save 50% of your take-home pay starting at age 20, you’ll be wealthy enough to retire by age 37. If you already have some assets now, you’re even closer than that. If you can save 75%, [your working career is only 7 years](https://www.mrmoneymustache.com/2012/01/13/the-shockingly-simple-math-behind-early-retirement/).
 
-The idea is to trim down all of your expenses to as reasonably low as they can go—and that really means _all_ of them. Daily latt&eacute;s, monthly gym memberships, cars, car insurance, phone bills, groceries, entertainment—everything should be considered. Mr. Money Mustache retired at 30, without winning the lottery or receiving a windfall inheritance, simply by not wasting money. Spending a few hours reading Mr. Money Mustache’s ideas could be one of the best things that you do today—or even in your life. This may sound like an overstatement, but it really is a brilliant message.
+The idea is to trim down all of your expenses to as reasonably low as they can go—and that really means _all_ of them. Daily lattés, monthly gym memberships, cars, car insurance, phone bills, groceries, entertainment—everything should be considered. Mr. Money Mustache retired at 30, without winning the lottery or receiving a windfall inheritance, simply by not wasting money. Spending a few hours reading Mr. Money Mustache’s ideas could be one of the best things that you do today—or even in your life. This may sound like an overstatement, but it really is a brilliant message.
 
 One example is that I switched my cell phone plan to a [Koodo pre-paid plan](https://www.koodomobile.com/prepaid-plans) in October 2016. Most of my time is spent either at school or at home where there is wifi, or outside in the mountains where there is no reception, so my data and minute usage are admittedly minimal. Cognizant that I am paying for every minute of call time and every megabyte downloaded (but also using all of these, instead of losing any unused balances at the end of each month), my phone is picked up less and less while out of the house. My average monthly phone bill is $24.61 at the time of this writing (there is a spreadsheet behind this calculation), and being decidedly less attached to my phone is much more liberating than any “unlimited” data plan.
 
@@ -134,7 +134,7 @@ It seems that many young adults who were raised in religious households in North
 
 One of the biggest philosophical arguments that brought me back to faith was the idea that success doesn’t necessarily equate to happiness. There is a prevalent idea in our mostly secular culture that happiness is thought—perhaps even _expected_—to result from success. We see this in lots of advertising: you’ve got a healthcare problem, we’ve got a pill that will quickly end your suffering; get away from it all and come on this dream vacation; use our online service to find the right life partner and you’ll be happy and fulfilled, forever. The meaning of success changes according to different cultural contexts but generally means having _more_ than either our current unrealized selves or everyone else: more money, more power, more beauty, more intelligence. Not everyone achieves success according to such contemporary definitions, which may be cause for disappointment, yet are those that do achieve success necessarily happier and less disappointed than those that don’t? I wrote about this in an essay on _The Princess Bride_ (again, the first of two novels required by my engineering degree) for a university english course, <a href="/pdf/essay2.pdf" target="_blank">On Fairy Tales, Success, and Happiness</a>:
 
-> Success at [the] adult level can be defined in quantitative ways, many of which relate to societal standing and material wealth. Attaining prosperity according to these standards is the embodiment of the American Dream, which presumes that happiness follows the realization of its prescribed success. Journalist Lauren Sandler affirms this conviction: “Over generations of prosperity and growth, the American Dream has become an American Expectation—a version of happiness achieved by entitlement and equation” (73). Sandler characterizes “this dream of arriving at some destination of deep fulfillment” as being “often no more than that: a dream” (77). The simplification that happiness is achievable by meeting tangible standards parallels the fairy tale model of everlasting happiness upon triumphant conflict resolution. … The assumption that unabated happiness automatically follows success can lead to disappointment and disillusion.
+> Success at \[the\] adult level can be defined in quantitative ways, many of which relate to societal standing and material wealth. Attaining prosperity according to these standards is the embodiment of the American Dream, which presumes that happiness follows the realization of its prescribed success. Journalist Lauren Sandler affirms this conviction: “Over generations of prosperity and growth, the American Dream has become an American Expectation—a version of happiness achieved by entitlement and equation” (73). Sandler characterizes “this dream of arriving at some destination of deep fulfillment” as being “often no more than that: a dream” (77). The simplification that happiness is achievable by meeting tangible standards parallels the fairy tale model of everlasting happiness upon triumphant conflict resolution. … The assumption that unabated happiness automatically follows success can lead to disappointment and disillusion.
 
 In _Mere Christianity_, C.S. Lewis similarly argues that worldly success, even of the superlative kind, doesn’t provide fulfillment:
 
@@ -150,7 +150,7 @@ While being _unsuccessful_ is understandably disappointing, the same can also be
 
 It was years of this kind of cynicism that finally made me curious about faith.
 
-In a written testimony at Timothy Keller’s Redeemer church, Kevin, a former Wall Street atheist, describes how he “realized that [his] achievements were ultimately unsatisfying, the approval of man is fleeting, that a carpe diem life lived solely for adventure is just a form of narcissism and idolatry. And so [he] became a believer in Christ.” Keller argues that a life not centred on God leads to emptiness—emptiness resulting from both unsuccessful _and_ successful lives—in _The Reason for God_:
+In a written testimony at Timothy Keller’s Redeemer church, Kevin, a former Wall Street atheist, describes how he “realized that \[his\] achievements were ultimately unsatisfying, the approval of man is fleeting, that a carpe diem life lived solely for adventure is just a form of narcissism and idolatry. And so \[he\] became a believer in Christ.” Keller argues that a life not centred on God leads to emptiness—emptiness resulting from both unsuccessful _and_ successful lives—in _The Reason for God_:
 
 > Building our lives on something besides God not only hurts us if we don’t get the desires of our hearts, but also if we _do_. Few of us get all of our wildest dreams fulfilled in life, and therefore it is easy to live in the illusion that if you were as successful, wealthy, popular, or beautiful as you wished, you’d finally be happy and at peace. That just isn’t so. In a _Village Voice_ column, Cynthia Heimel thought back on all the people she knew in New York City before they became famous movie stars. One worked behind the makeup counter at Macy’s, one worked selling tickets at movie theaters, and so on. When they became successful, every one of them became more angry, manic, unhappy, and unstable than they had been when they were working hard to get to the top. Why? Heimel writes:
 >
@@ -238,7 +238,7 @@ Canadian cyclist Ryan Correy perhaps perfected the concept of bike sufferfests, 
 >
 > After hitting the gym for an hour, we’d clean up in trendy, chic outfits, then text to meet at a nearby rooftop lounge. …
 >
-> Cutting out early, I walk a few blocks home to my simply modern, one-bedroom bachelor bad. Early tomorrow [Saturday] morning, the plan is to head west to Banff with my hiking group. And then, on Sunday, I’ll take my four-legged companion out for a walk, finishing up in the afternoon at a coffee shop, sketching memories for a book on my adventures.
+> Cutting out early, I walk a few blocks home to my simply modern, one-bedroom bachelor bad. Early tomorrow \[Saturday\] morning, the plan is to head west to Banff with my hiking group. And then, on Sunday, I’ll take my four-legged companion out for a walk, finishing up in the afternoon at a coffee shop, sketching memories for a book on my adventures.
 >
 > _That doesn’t sound too bad. Not bad at all._ (321–322)
 
@@ -280,11 +280,11 @@ A number of my outdoor buddies have flexible schedules permitted by careers in n
 
 Aforementioned Gerlinde Kaltenbrunner worked as a nurse before pursuing professional alpinism. Ed Viesturs, the first American to accomplish the same feat of climbing all 8,000 metre peaks without oxygen, left his career as a veterinary surgeon to pursue mountaineering, though not without uncertainty, as he details in _No Shortcuts to The Top: Climbing the World’s 14 Highest Peaks_:
 
-> That late autumn [1993] was one of the most depressing times in my life. I would just sit there in my basement apartment, staring at the phone, wondering, What the hell am I doing? I seriously considered going back to being a vet. When I glanced up, I could see my framed diploma from Washington State, staring down at me from the wall. It was not only depressing—it was a truly scary time. I was thirty-four years old, I’d abandoned my profession, and for all the expeditions I’d gone on, I could see no way in the future to make my living from mountaineering.
+> That late autumn \[1993\] was one of the most depressing times in my life. I would just sit there in my basement apartment, staring at the phone, wondering, What the hell am I doing? I seriously considered going back to being a vet. When I glanced up, I could see my framed diploma from Washington State, staring down at me from the wall. It was not only depressing—it was a truly scary time. I was thirty-four years old, I’d abandoned my profession, and for all the expeditions I’d gone on, I could see no way in the future to make my living from mountaineering.
 >
 > One day I was sitting there with my head literally in my hands when the phone rang. …
 >
-> “[Mountain Hardwear wants] you to be our key sponsored climber.”
+> “\[Mountain Hardwear wants\] you to be our key sponsored climber.”
 
 Ed went on to finish climbing all the 8,000 metre peaks and then went into motivational speaking and writing, which seems to be path that many successful adventurers follow later in their careers.
 
@@ -302,39 +302,39 @@ If city life works for you, great. If you live in the city and seek more adventu
 
 ## Mistakes and Mentorship in the Mountains
 
-**3:30 AM, July 27, 2013**  
+*3:30 AM, July 27, 2013*\
 After not sleeping a wink in the Goat Creek parking lot near Canmore, Alberta, we set off to attempt the Rundle traverse. We—a ragtag group of six newbie climbers—started hiking up the East End of Rundle (EEOR) off under a clear, dark ski. Our first mistake was our group size: six is double or triple the size you want for an objective like the Rundle traverse, a huge day covering the 11 individual summits of Mount Rundle between Canmore and Banff with a few pitches of technical climbing.
 
 I had met two of the guys in our party on an introductory mountaineering course earlier that summer. With a few additions our Rundle traverse team had expanded to six, with two unable to attend a meet-and-greet session at Wasootch slabs a few days beforehand (which served as my cursory introduction to trad climbing). This was our second mistake: not knowing each other well and not having previously climbed a less ambitious objective together.
 
 Hiking up the easy scramble route on lower EEOR, our group split up due to differences in pacing and routefinding decisions. At one point I regrouped with two other guys, with the other three nowhere to be seen. Fortunately, with cell coverage, I was able to call someone in the other group, and we were all able to regroup higher up the mountain.
 
-**5:40 AM**  
+*5:40 AM*\
 We summited EEOR just as it was starting to get light out. Next we headed north along Rundle’s undulating summit ridge. After a few hours of easy hiking, we came to a section in the ridge that required downclimbing a chimney. One member wasn’t comfortable downclimbing it without a rope, so we set up a body belay for him, paying out rope connected to three of us acting as an anchor rather than wasting time building a proper anchor in the nearby choss (loose, crumbly rock) that also comprises so much of the Rockies. The three of us that formed the anchor then downclimbed the chimney, and we all continued along the ridge at a pace that was clearly starting to be too slow—our third mistake: not moving quickly and efficiently.
 
-**10:30 AM**  
+*10:30 AM*\
 Further along the ridge, we encountered another notch, a vertical cliff that we would need to descend. One guy started downclimbing the middle of it only to find that it steepened and became vertical—if not overhanging—below the bulge that had been visible from above. This time we set up a proper anchor and lowered the first climber and two others down the cliff. The remaining three of us looked around and found an easy downclimb to the east of the cliff, thus bypassing the vertical section and taking all of our trad gear with us (as opposed to leaving some of it as a rappel anchor). This was another mistake: poor routefinding and wasting time rappelling when an easy alternative was available with a bit of investigation.
 
-**12:30 PM**  
+*12:30 PM*\
 By now it was mid day, and we were not as far along as we would have liked to have been, having made it past the sixth summit to the low point between the sixth and seventh summits. In skiing and climbing teams, group decision making can be an interesting study in psychology. When things don’t go as planned—and they often don’t in the mountains—it’s easy to point fingers and cast blame, particularly on weaker members. In our case, we suggested that two members, one being the guy who wanted a rope to descend the first chimney, abort their attempt and descend down the nearby drainage to Goat Creek then walk back up to their car. They agreed. (They made it back to their car around 10 PM.) Sometimes there can be very bad blood in outdoor teams, causing bitter, multi-decade-long conflicts like the case of Walter Bonatti on the 1954 Italian [K2 ascent](https://www.explorersweb.com/everest_k2/news.php?id=10100), where he accused his teammates of abandoning him, while they in turn accused him of trying to sabotage their summit push. While this Rundle traverse attempt wasn’t such a case, it does demonstrate the importance of selecting team members who are compatible both experience wise and personality wise.
 
-**2:30 PM**  
+*2:30 PM*\
 Group drama behind, the remaining four of us summited the seventh sub-peak of Rundle, its highest point. A lingering snowpatch in the ascent gulley provided a drip to fill our water bottles. There had been a few easy fifth-class (falling is not recommended) moves to gain this summit, but the real fifth-class section isn’t until the tenth peak. Moving down loose, exposed terrain, we came to the top of another cliff on the eighth peak. Applying the lesson we had learned hours earlier about looking for easier alternative descent routes, we searched around for different ways down, but found nothing obvious. A previous party had left a rope hanging at a high anchor. It had been swinging in the wind for perhaps a few seasons, rubbing against the jagged limestone below, and its outer sheath had worn off in places, showing its fraying core strands. The rope was clearly no longer usable, though our own rope wasn’t long enough to re-use the same anchor. Fortunately, there was another chimney lower down, allowing for a shorter rappel with our rope.
 
-**7:30 PM**  
+*7:30 PM*\
 Past the summit of the ninth peak, the four of us agreed that it was time to bail. Ascending the tenth peak required climbing a fifth-class chimney, and there would be another fifth-class headwall to climb the eleventh and final peak. If we could get up these peaks, then the descent down to Banff would be along the easy West End of Rundle (WEOR) hiking trail; however, we were moving too slowly and weren’t in amazing shape to tackle this upcoming crux (the hardest part of the route). With about 1600 vertical metres between us and the valley floor, we started descending a nearby scree slope that led downhill. Even if this was an easy descent, we would still likely run out of daylight.
 
 The big, chunky scree gradually turned into a large slab. A water-worn drainage channel formed the obvious descent route, which we followed. A common issue with descending unknown terrain is that you can end up stuck atop a cliff—getting “cliffed out.” While we were actually prepared to deal with such a scenario thanks to the light trad rack that we had used multiple times already, we did not want a complicated, slow descent with multiple rappels, given that there were known scramble routes elsewhere on the mountain.
 
 The slab steepened but never got so steep that it couldn’t be descended by friction. Past a couple of fortunately dry “waterslides,” we re-entered treeline after quite a few hours high in the alpine. Bushwhacking down hundreds of vertical metres of forest _sucked_, though I have now come to appreciate suffering in the outdoors—perhaps a bit too much sometimes.
 
-**12:30 AM, July 28**  
+*12:30 AM, July 28*\
 Finally reaching the Goat Creek trail at valley bottom, we stopped for a brief rest. One friend crawled into the fetal position. Five kilometres still separated us from the edge of Banff. This one-hour hike ended at the Banff Springs Golf Course, where we all crashed and dumped our packs, thus ending our 22-hour ordeal. A car approached us that turned out to be driven by a night security guard, the first person outside our party that we’d seen in over 24 hours. He saw how exhausted we were and let us stay where we were, perhaps a refreshing encounter for him compared to chasing away the usual Saturday-night troublemakers. We called a cab to drive us the remaining few kilometres into Banff.
 
-**2:00 AM**  
+*2:00 AM*\
 We reached downtown Banff, where the party that is high-season Banff was roaring away. Our first stop was to get pizza, which we found at a local convenience store that served that crappy hours-old pizza from those glass warming ovens. It might as well have been a club given all the crowding drunks and blaring tunes. To this day, I have never seen anyone talk as fast and furiously as the cashier in that store. _High_-season indeed.
 
-**3:00 AM**  
+*3:00 AM*\
 Earlier we had glossed over the detail of what we were going to do when we got to Banff—crash in town or somehow drive back to our car—and it was now a more urgent concern. I called a number of hotels, who all answered to their credit, but there was exactly zero vacancy in all of Banff. We didn’t have sleeping gear and thus couldn’t comfortably bivy in the bush anywhere, so we called another cab that said they could drive us back to Goat Creek.
 
 Waiting for our cab outside McDonald’s, a wasted tourist in a bright yellow Arc’teryx jacket approached and befriended us. Too tired to make any effort to either converse with him or to shoo him away, we passively listened to his drunken chatter, a two-track monologue that alternated between bitterness in response to his father’s opinion of his sartorial colour selection—“Fuck you, dad. I’m not a fucking banana. This is a great jacket.”—and contentment over other remarkable moments in his life—“It was _siiick_. It was fucking _siiick_.”
@@ -361,7 +361,7 @@ Canadian alpinist Barry Blanchard—now the [Associate Director](https://yamnusk
 >
 > …
 >
-> Gray [his partner] couldn’t climb the chimney. “Keep the rope tight!” he wailed.
+> Gray \[his partner\] couldn’t climb the chimney. “Keep the rope tight!” he wailed.
 >
 > A current of bewildered fear crackled on his words like radio static and then he fell. … He fell five more times, and then just sat on the cable taut rope for ten minutes. …
 >
@@ -377,7 +377,7 @@ Canadian alpinist Barry Blanchard—now the [Associate Director](https://yamnusk
 >
 > …
 >
-> By 9:00 p.m., the night before, my mother had become frantic with worry. She called Gray’s mother, then she called the Calgary City Police, the Royal Canadian Mounted Police (RCMP), the Fire Department, and the Banff Wardens. … Soon the Calgary Mountain Rescue Group called her. John Lauchlan [a leading Canadian alpinist at the time, who later [died soloing](https://gripped.com/articles/climbing-accidents-in-the-rockies/) Polar Circus at 27] had to put down his beer and leave the party he was at.
+> By 9:00 p.m., the night before, my mother had become frantic with worry. She called Gray’s mother, then she called the Calgary City Police, the Royal Canadian Mounted Police (RCMP), the Fire Department, and the Banff Wardens. … Soon the Calgary Mountain Rescue Group called her. John Lauchlan \[a leading Canadian alpinist at the time, who later [died soloing](https://gripped.com/articles/climbing-accidents-in-the-rockies/) Polar Circus at 27\] had to put down his beer and leave the party he was at.
 >
 > Dawn came slowly. I finally found the road and fell from the forest into the ditch. I was totally fucked, shattered. I stood slowly and shouted back to Gray. He tumbled out of the forest just as the RCMP cruiser charged to us and ground to a stop, wheels locked, dust swirling. I folded back onto my ass in the ditch.
 >
@@ -436,7 +436,7 @@ Kay describes a time during his work as a ski patroller at Blackcomb when even _
 
 > The last thing to do before opening was to position myself at the top of Showcase Chute, a permanently closed, northeast-facing bowl leeward to the storm winds. A quick look showed a perfectly placed bomb hole that the helicopter crew had delivered an hour previous to an otherwise virgin slope of immaculate powder. It was by design that I found myself there, as Showcase is among the best lines on the mountain and a fitting prize for a job well done before a well deserved breakfast. I dropped in and stopped before committing. As was my habit, I did a quick review of the day’s work, looking for error or cues that I had missed something, that my assessment of good stability was false. Nothing. Skies were blue, snow was fine and I could practically taste the bacon and hash browns.
 >
-> Then, without thinking, I ski cut to the right. [Ski-cutting is stability test that deliberately tries to safely initiate an avalanche on a suspect slope.] Instantly, a fracture shot a hundred feet in front of my skis and my prize slid away with a hiss. It first went airborne over the first rock band, then loudly roared over the next, finishing dramatically with a big boiling powder cloud filling half the valley below.
+> Then, without thinking, I ski cut to the right. \[Ski-cutting is stability test that deliberately tries to safely initiate an avalanche on a suspect slope.\] Instantly, a fracture shot a hundred feet in front of my skis and my prize slid away with a hiss. It first went airborne over the first rock band, then loudly roared over the next, finishing dramatically with a big boiling powder cloud filling half the valley below.
 >
 > Sonuvagun! My control partners joined me on the slope with wide eyes, no longer thinking of breakfast. We muttered a few Hail Marys and then descended the bed surface to survey the damage. A good size 2.5 it was. What was remarkable was that the morning’s bombing hadn’t triggered it. But there you go: a rare but not impossible post-control avalanche. An outlier to the norm. The unforeseen. Bad luck or, as it turned out this time, good luck.
 
@@ -474,7 +474,7 @@ After exchanging celebratory fist-bumps with the split-boarders when they arrive
 
 Skiing down from the summit, I encountered a party of two climbing our uptrack. This is quite routine as following an existing uptrack is much easier than creating your own, and many popular backcountry-ski locations have established uptracks throughout the season due to high traffic (snowfall may partially or completely bury old uptracks, requiring new ones to be made). I stopped to chat with the group of two, an old man and a young woman, as travellers in the backcountry are usually pretty friendly.
 
-“Are you part of the ACC [Alpine Club of Canada]?” the old man demanded without saying, “Hi.”
+“Are you part of the ACC \[Alpine Club of Canada\]?” the old man demanded without saying, “Hi.”
 
 “What, no, why?” I replied, taken aback by his discourtesy.
 
@@ -586,7 +586,7 @@ With no gear beside approach shoes, a chalk bag, and headphones, this man was fr
 
 The soloist made his way past our leader without incident, his light-and-fast approach contrasting ever-so-conspicuously to our leader’s jangling hardware store of gear.
 
-### An Alternative Super Bowl&nbsp;Sunday
+### An Alternative Super Bowl Sunday
 
 On Super Bowl Sunday in February a few years ago, I went ice climbing with a friend, Franz we’ll call him. He had been ice climbing lots and had become quite good at leading steeper ice. Our objective was to climb [A Bridge Too Far](https://www.summitpost.org/a-bridge-too-far-iv-wi-4/277366), a four-pitch ice climb in Kananaskis Country.
 
@@ -696,7 +696,7 @@ Friend, as we tried to find the Playground dry-tooling crag on Grotto Mountain f
 
 ---
 
-Me, chirping a friend for prioritizing his job over outdoor fun, to another friend as we all planned a backcountry ski day together: The rare beast known as [Friend 1] is rumoured to be making an appearance on this trip.
+Me, chirping a friend for prioritizing his job over outdoor fun, to another friend as we all planned a backcountry ski day together: The rare beast known as \[Friend 1\] is rumoured to be making an appearance on this trip.
 
 Friend 2: I know! I’m bringing a camera.
 
@@ -708,7 +708,7 @@ Me: Let’s just say that my skis got B3at.
 
 ---
 
-Me, getting all philosophical on risk, loss, reward, and living: That’s where the title of _One Day as a Tiger_ [John Porter’s book subtitled _Alex Macintyre and the Birth of Light and Fast Alpinism_ that describes the life of Alex Macintyre, an aspiring British alpinist who died at 28 while attempting a new route on Annapurna] comes from: “It’s better to live one day as a tiger than a thousand years as a sheep.”
+Me, getting all philosophical on risk, loss, reward, and living: That’s where the title of _One Day as a Tiger_ \[John Porter’s book subtitled _Alex Macintyre and the Birth of Light and Fast Alpinism_ that describes the life of Alex Macintyre, an aspiring British alpinist who died at 28 while attempting a new route on Annapurna\] comes from: “It’s better to live one day as a tiger than a thousand years as a sheep.”
 
 Friend, without missing a beat: I mean, I suppose it depends on which Welsh farmer is fucking you.
 
@@ -732,19 +732,19 @@ Friend 1: that’s just common sense.
 
 Me: Just make sure you don’t cut yourselves when viewing my pics. As far as glass goes, that’s a sharp lens.
 
-Friend 1: [Friend 4] approves of your pun, again!
+Friend 1: \[Friend 4\] approves of your pun, again!
 
 Me: What can I say? I like stuff that’s cutting edge.
 
 Friend 2: sigh…
 
-Me: Aw c’mon. This has been a slice![^7]
+Me: Aw c’mon. This has been a slice\![^7]
 
 [^7]: Due to reasons unknown—certainly not due to any one individual in particular—horrible puns somehow mysteriously became the preferred form of humour in one of my climbing circles. Weird.
 
 ---
 
-Friend 1, in an email chain planning a trad climb up Grillmair’s Chimney on Yamnuska: Are we then climbing on your halfs [half ropes, as opposed to single ropes]?
+Friend 1, in an email chain planning a trad climb up Grillmair’s Chimney on Yamnuska: Are we then climbing on your halfs \[half ropes, as opposed to single ropes\]?
 
 Friend 2: Yes… I guess you could say it is Half Time.
 
@@ -760,7 +760,7 @@ Friend 1: Cam we get back to the more important discussion about gear, or are yo
 
 Friend 3: russ, you now have campetition.
 
-Friend 2: You can’t just sling your puns around like that, [Friend 3]. You have to anchor them within an otherwise sensible sentence.
+Friend 2: You can’t just sling your puns around like that, \[Friend 3\]. You have to anchor them within an otherwise sensible sentence.
 
 Friend 3: hahaha. i got nothing. hats off to you.
 
@@ -801,8 +801,8 @@ Friend 1, in a group chat planning a winter ski ascent of Mount Joffre:
 >
 > Two things:
 >
-> 1.  I woke up this morning with a cold. I am going to see how I feel tomorrow morning but there is a high chance of my stubbornness outweighing logical thought even if I feel worse. That being said you may not want to share a tent with me, does anyone have an extra winter tent?
-> 2.  What about a summit of Cordonnier as well? It’s on the same ridge and is rated an easy scramble in the summer with mild, brief exposure. Thoughts?
+> 1. I woke up this morning with a cold. I am going to see how I feel tomorrow morning but there is a high chance of my stubbornness outweighing logical thought even if I feel worse. That being said you may not want to share a tent with me, does anyone have an extra winter tent?
+> 2. What about a summit of Cordonnier as well? It’s on the same ridge and is rated an easy scramble in the summer with mild, brief exposure. Thoughts?
 >
 > In the meantime I will be drinking lots of tea and sticking ginger and echinecea up my butt to get better. That’s how you do it right?
 
@@ -820,13 +820,13 @@ Friend 1: exactly…
 
 ---
 
-Friend 1, in a group chat: Hey all. Time for another rope workshop. After conversations with [Friend 2] and [Friend 3], it seems like one thing we really need to focus on is anchor building and multipitch transitions. So. Let’s practice this stuff. U of C climbing gym, Thursday, at 6 PM. Let’s also bring a few ropes so we’re not monopolizing the climbing gym’s ropes. Beers at the LDL [Last Defence Lounge] to follow.
+Friend 1, in a group chat: Hey all. Time for another rope workshop. After conversations with \[Friend 2\] and \[Friend 3\], it seems like one thing we really need to focus on is anchor building and multipitch transitions. So. Let’s practice this stuff. U of C climbing gym, Thursday, at 6 PM. Let’s also bring a few ropes so we’re not monopolizing the climbing gym’s ropes. Beers at the LDL \[Last Defence Lounge\] to follow.
 
 Also bring a prussik cord, some locking biners, and a reverso-style belay device
 
 Me: I’m in
 
-Friend 4: [Friend 5] and I are in Whistler. Any chance we could do wednesday? Otherwise we’ll catch up with you guys next time.
+Friend 4: \[Friend 5\] and I are in Whistler. Any chance we could do wednesday? Otherwise we’ll catch up with you guys next time.
 
 Friend 1: Wednesday is possibly an option for me if it works for everyone else
 
@@ -842,26 +842,26 @@ Friend 6: Can’t make wednesdays, see you next time!
 
 Friend 4: look what I’ve done…
 
-Friend 3: Typical [Friend 4]
+Friend 3: Typical \[Friend 4\]
 
 Friend 1: What a dick
 
 Friend 4: guys, I’m right here
 
-Friend 1: Quick guys, use bigger words so [Friend 4] can’t follow the conversation
+Friend 1: Quick guys, use bigger words so \[Friend 4\] can’t follow the conversation
 
 Friend 2: can’t make wednesday. you need to book me at least a week in advance with my secretary.
 
-Friend 3: … I have a name [Friend 2]
+Friend 3: … I have a name \[Friend 2\]
 
 Friend 2: there is a difference between chum and secretary. how many times do i have to tell you that?
 there is a reason why you haven’t made the leap from chum to secretary.
 
-Friend 1: It’s spelled with a “p,” [Friend 2]
+Friend 1: It’s spelled with a “p,” \[Friend 2\]
 
 Friend 6: secretaryp?
 
-Friend 3: Hahhaa I think [Friend 6] wins
+Friend 3: Hahhaa I think \[Friend 6\] wins
 
 Friend 2: what am i? a secretary? i can’t be bothered with proper spelling all the time.
 
@@ -905,7 +905,7 @@ Friend: There wasn’t much left. He’s a bit one-sided now.
 
 ---
 
-Friend 1, referring to a black leather bill-fold: Whose wallet is this? It’s a dude wallet, but none of the guys have claimed it. It’s certainly not [Friend 2, the only girl on the trip]’s.
+Friend 1, referring to a black leather bill-fold: Whose wallet is this? It’s a dude wallet, but none of the guys have claimed it. It’s certainly not \[Friend 2, the only girl on the trip\]’s.
 
 Friend 2, girl: Oh, there’s my wallet!
 
@@ -939,11 +939,11 @@ My stories included backcountry skiing and outdoor pursuits; writing; photograph
 
 These stories were then assessed using the [MCORE](https://motivationalcore.com) software, an online survey-based assessment tool that “scientifically identifies your motivations in seconds,” to determine my motivational blueprint. My top three motivating factors and a description of each are summarized below:
 
-1. **Make it Right**  
+1. *Make it Right*\
    You are motivated to do things the “right” way. You want to consistently follow certain standards and principles that you bring to all your efforts and involvements. You refer to these standards as guides as you progress through a job, assignment, responsibility, or creative activity. In your mind, the success and/or validity of your own work and the work of the people around you is measured by how well it matches the right way. The standards you adhere to may be learned and commonly acknowledged criteria of correctness, propriety, or excellence in your profession, your trade or the society in general. There is probably a quality of permanence to them, and people in your realm of activity show a common respect for them. On occasion you may develop ideals that are exclusively your own and calculated to serve as an expression of your individuality and distinctiveness. With maturity the way you define what is right will likely grow more complex and creative, particularly as you work with a wide variety of people.
-2. **Collaborate**  
+2. *Collaborate*\
    You enjoy being involved in efforts in which people work together for a common purpose. You want to be part of a team or group, to participate in its activities, and to contribute in some way to its success. You may be attracted to and seek to join groups that reflect your own values and/or interests or support causes you believe to be worthwhile. It is possible, on the other hand, that you adopt as your own the goals and identity of the group in which you seek to belong. In either case, you want to play an active role in furthering the interests of the group or organization and to help it to realize its objectives. Your satisfaction comes in knowing that you are accepted by the group and that your participation in it and what you have to offer are needed and important.
-3. **Master**  
+3. *Master*\
    Your motivation is satisfied when you are able to gain complete command of a skill, subject, procedure, technique, or process. You want your knowledge, execution, or control over the intricacies and details involved to be flawless. The focus of your attention may be a sales technique, production procedure, or a core method employed in a trade or craft. You might want to master a sport like golf, tennis, or skiing[^9]. It could be that you concentrate on the principles behind an engineering problem or on some economic, scientific, or philosophical concept. You may seek command over a system, the variables of a process, or the various elements of a multi-faceted job responsibility. It may be some element of your character or your nature that you seek to perfect. In any case, your achievements are full of such examples. Your thinking and talents are oriented toward mastery, your goals toward perfection.[^10]
 
 [^9]: How did it know?!
@@ -1000,7 +1000,7 @@ With all of this in mind, I’m going to try to working in software development 
 
 They say your twenties are for finding yourself. Here’s what I have found: I absolutely _love_ being outside and have been truly blessed to explore the mountains in ways that few ever get to. Photography and perhaps now writing are my preferred means to share these experiences. I hope to inspire others to be physically active or to go on adventures that they might not otherwise undertake—with the proper training and preparation, that is. Seriously, start out small and work your way up as one ignorant move could be your last.
 
-The mountains are a source of inspiration to me and many others. They are the main subject of my photography and frequent topics I discuss in conversation or writing. It can be challenging to articulate why “mountains [are] so powerful and inspirational,” but alpinist Renan Ozturk offers his thoughts in an interview in the Winter 2017/18 issue of _Coast Mountain Culture_:
+The mountains are a source of inspiration to me and many others. They are the main subject of my photography and frequent topics I discuss in conversation or writing. It can be challenging to articulate why “mountains \[are\] so powerful and inspirational,” but alpinist Renan Ozturk offers his thoughts in an interview in the Winter 2017/18 issue of _Coast Mountain Culture_:
 
 > I don’t know if it’s something that you can describe. I think that’s the question everyone wants to know the answer to. If you could answer it, I think many of us would be without a job. That’s what we all try to do, and you always feel like you just scratch the surface. You try to paint it. You try to climb up there. You endure to catch it with a picture or with a virtual reality camera and make films about it and all of those things: they’re just the beginning of trying to explain it. It’s endless. That’s why it’s kind of cool, because it’s an endless well of inspiration. It’s always changing and coupled by the cultures and interactions, with so many stories there. That’s why it can get stressful, because you can only do so much. (100)
 
@@ -1010,7 +1010,7 @@ As with my last [ultra-long-form essay](/journal/why-i-returned-to-faith), this 
 
 > “Somehow I believed that writing was one way to let something of lasting value emerge from my little, quickly passing life,” Nouwen once wrote, a sentiment that expresses what every writer feels. Writing was an act of discovery for him as well as for his readers:
 >
-> > Most students think that writing means writing down ideas, insights, visions. They feel that they must first have something to say before they can put it down on paper. For them writing is little more than recording a pre-existent thought. But with this approach true writing is impossible. Writing is a process in which we discover what lives in us. The writing itself reveals what is alive … The deepest satisfaction of writing is precisely that it opens up new spaces within us of which we were not aware before we started to write. To write is to embark on a journey whose final destination we do not know.  
+> > Most students think that writing means writing down ideas, insights, visions. They feel that they must first have something to say before they can put it down on paper. For them writing is little more than recording a pre-existent thought. But with this approach true writing is impossible. Writing is a process in which we discover what lives in us. The writing itself reveals what is alive … The deepest satisfaction of writing is precisely that it opens up new spaces within us of which we were not aware before we started to write. To write is to embark on a journey whose final destination we do not know.\
 > > (From _Reflections on Theological Education_) (298)
 
 In starting to write this essay a number of months ago, I wasn’t entirely sure of the direction that it would take, or that I’d be digging up old emails and group chats—but oh what fun it was! Sometimes I’d go days without writing, though ideas and inspiration would often come away from the keyboard, either in discussions with others or in spending time outside—or both at the same time. Some of you may recognize ideas in this essay from conversations or experiences that we’ve shared—hopefully you’ll agree with my interpretation of the events—just know that I truly do appreciate your ideas, wisdom, perspective, and friendship. Perhaps discussions or experiences we share will make it into a future essay.

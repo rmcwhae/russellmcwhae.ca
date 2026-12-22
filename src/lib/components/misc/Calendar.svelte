@@ -21,8 +21,10 @@
     <a
         href={asset('/pdf/' + filename)}
         target="_blank"
-        rel="noopener noreferrer nofollow">{@render children?.()}</a
+        rel="noopener noreferrer nofollow"
     >
+        {@render children?.()}
+    </a>
     <div class="mb-2">
         {#if purchase}
             <ButtonSet>

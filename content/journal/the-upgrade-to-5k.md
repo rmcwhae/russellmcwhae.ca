@@ -61,21 +61,21 @@ A higher-end sibling model was announced too: the 27-inch 5K Studio Display XDR.
 
 Many third-party manufacturers have started selling 5K displays. Prices range from $830 to $1,729, all less than Apple’s offerings. Currently shipping options include:
 
-- **ASUS ProArt Display PA27JCV** ($999): 60Hz IPS, Mac-focused
-- **ASUS ROG Strix 5K XG27JCG** ($999): dual-mode IPS, 5K@180Hz / 1440p@330Hz, gaming-focused
-- **BenQ PD2730S** ($1,729): 60Hz IPS, Thunderbolt 4
-- **Samsung ViewFinity S9** (~$1,000): 60Hz IPS, Thunderbolt 4 (harder to find)
-- **ViewSonic ColorPro VP2788-5K** ($1,170): 60Hz IPS, Thunderbolt 4
+- *ASUS ProArt Display PA27JCV* ($999): 60Hz IPS, Mac-focused
+- *ASUS ROG Strix 5K XG27JCG* ($999): dual-mode IPS, 5K@180Hz / 1440p@330Hz, gaming-focused
+- *BenQ PD2730S* ($1,729): 60Hz IPS, Thunderbolt 4
+- *Samsung ViewFinity S9* (\~$1,000): 60Hz IPS, Thunderbolt 4 (harder to find)
+- *ViewSonic ColorPro VP2788-5K* ($1,170): 60Hz IPS, Thunderbolt 4
 
 A few other 5K monitors have either been announced or are not yet widely available (at least in Canada):
 
-- **AOC AGON PRO AGP277KX** (price unknown): dual-mode IPS, 5K@180Hz / 1440p@350Hz
-- **Hisense GX Ultra** (price unknown): glossy dual-mode mini-LED, 5K@180Hz / 1440p@330Hz, China only
-- **KTC H27P3** (~$830): dual-mode IPS, 5K@60Hz / 1440p@120Hz
-- **Kuycon G27P** (~$1,250): 60Hz IPS
-- **LG Ultra Gear Evo AI 27GM950B-B** (~$1,400): dual-mode mini-LED, 5K@180Hz / 1440p@330Hz
-- **MSI MAG 271KPD7** (price unknown): dual-mode IPS, 5K@75Hz / 1440p@300Hz
-- **MSI MPG 271KRAW16** (price unknown): dual-mode mini-LED, 5K@165Hz / 1440p@330Hz
+- *AOC AGON PRO AGP277KX* (price unknown): dual-mode IPS, 5K@180Hz / 1440p@350Hz
+- *Hisense GX Ultra* (price unknown): glossy dual-mode mini-LED, 5K@180Hz / 1440p@330Hz, China only
+- *KTC H27P3* (\~$830): dual-mode IPS, 5K@60Hz / 1440p@120Hz
+- *Kuycon G27P* (\~$1,250): 60Hz IPS
+- *LG Ultra Gear Evo AI 27GM950B-B* (\~$1,400): dual-mode mini-LED, 5K@180Hz / 1440p@330Hz
+- *MSI MAG 271KPD7* (price unknown): dual-mode IPS, 5K@75Hz / 1440p@300Hz
+- *MSI MPG 271KRAW16* (price unknown): dual-mode mini-LED, 5K@165Hz / 1440p@330Hz
 
 If you can find one—I could not—KTC’s H27P3 is the best value offering of all the 5K displays, apparently available for as little as $830. This list is not comprehensive. The site [RetinaDisplays.com](https://retinadisplays.com/) maintains a list of 4K, 5K, and 6K monitors that meet Apple’s 218+ PPI Retina requirement.
 
@@ -83,9 +83,9 @@ Similar to Apple’s high-end Studio Display XDR, many manufacturers are startin
 
 I am particularly intrigued by the LG Ultra Gear Evo AI 27GM950B-B, estimated to cost $1,400. On paper, its panel specs match those of the $4,499 Apple Studio Display XDR: a mini-LED panel with high refresh rates. While it may not include goodies like a built-in webcam or Thunderbolt connectivity, it would be around one third of the cost.
 
-The demand for affordable 5K monitors is high enough that a fascinating cottage industry has developed. It has become possible to convert many of the 2014–2019 5K iMacs into standalone displays by gutting their old internals and replacing them with aftermarket conversion boards. Quinn Nelson of Snazzy Labs made a video about this, [I Turned a $200 iMac Into a $1,600 Studio Display! [USD]](https://www.youtube.com/watch?v=5q3SdtiLAPk):
+The demand for affordable 5K monitors is high enough that a fascinating cottage industry has developed. It has become possible to convert many of the 2014–2019 5K iMacs into standalone displays by gutting their old internals and replacing them with aftermarket conversion boards. Quinn Nelson of Snazzy Labs made a video about this, [I Turned a $200 iMac Into a $1,600 Studio Display! \[USD\]](https://www.youtube.com/watch?v=5q3SdtiLAPk):
 
-> Non-integer scaling on macOS drives me insane. Text at 4K on a 27-inch display is just a little fuzzy, enough that it may _vuelve loco_ [Spanish for going crazy]. And I know that I’m pathetic, but, you know, I want an Apple monitor, ideally on the cheap. The thing is—I’ve already got one. It’s just inconveniently attached to this worthlessly old and slow 2014 computer.
+> Non-integer scaling on macOS drives me insane. Text at 4K on a 27-inch display is just a little fuzzy, enough that it may _vuelve loco_ \[Spanish for going crazy\]. And I know that I’m pathetic, but, you know, I want an Apple monitor, ideally on the cheap. The thing is—I’ve already got one. It’s just inconveniently attached to this worthlessly old and slow 2014 computer.
 
 I saw someone selling such a converted iMac in Vancouver for $600. It went quickly.
 

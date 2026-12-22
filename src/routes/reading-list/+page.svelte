@@ -71,8 +71,9 @@
                                         href={book.url}
                                         target="_blank"
                                         rel="noopener noreferrer"
-                                        >{book.title}</a
                                     >
+                                        {book.title}
+                                    </a>
                                     <!-- eslint-enable svelte/no-navigation-without-resolve -->
                                 {:else}
                                     {book.title}

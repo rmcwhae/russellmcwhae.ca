@@ -9,7 +9,7 @@ category: Outdoor
 
 ## Introduction
 
-**6:45 PM, April 3, 2021**  
+*6:45 PM, April 3, 2021*\
 It’s magic hour and I’m in the middle of Upper Arrow Lake, taking the ferry from Galena Bay to Shelter Bay, on my way back to Revelstoke. I had spent the day mountain biking at Mount Abriel, which had gone on longer than expected due to the unusually mild weather (shorts and a t-shirt) and high stoke, necessitating a quick, out-of-the-way detour into nearby Nakusp to refuel with take-out pizza.
 
 Despite being relatively close to Revelstoke, day-trips to Nakusp often feel longer than a single day. Something about catching a ferry and the associated scheduling concerns (time it wrong and you have to wait for up to an hour or more) make it feel further away than it actually is (105 kilometers each way). It’s thus a great way to get a change of scenery without the commitment of an overnight trip.

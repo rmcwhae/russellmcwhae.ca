@@ -117,7 +117,7 @@ The protagonist, Doctor Paul Proteus, a talented engineer, becomes disillusioned
 
 Katharine, Paul’s secretary, asks him if he thinks there will be a Third Industrial Revolution, in the same way that “the first and second ones must have been sort of inconceivable at one time.” Paul replies:
 
-> “To the people who were going to be replaced by machines, maybe. … In a way, I guess the third one’s been going on for some time, if you mean thinking machines. That would be the third revolution, I guess—machines that devaluate human thinking. Some of the big computers like EPICAC [a fictional supercomputer that is “dead right about everything”] do that all right, in specialized fields.”
+> “To the people who were going to be replaced by machines, maybe. … In a way, I guess the third one’s been going on for some time, if you mean thinking machines. That would be the third revolution, I guess—machines that devaluate human thinking. Some of the big computers like EPICAC \[a fictional supercomputer that is “dead right about everything”\] do that all right, in specialized fields.”
 >
 > “Uh-huh,” said Katharine thoughtfully. … “First the muscle work, then the routine work, then, maybe, the real brainwork.”
 >
@@ -137,7 +137,7 @@ I recently attended [a lecture](https://www.youtube.com/live/Bt1YaHwYXYA?t=2518s
 
 Such a fatalistic attitude epitomizes the loss of dignity and agency Vonnegut warned about. Sullivan counters that we all have “little bits of political or economic agency” in how we vote or spend our money (like on software subscriptions) and that “absolutely everyone matters.”
 
-Sullivan admits that “there are some pretty dire projections” about jobs getting replaced by AI. She explains that this raises not only economic questions but ethical ones, like if it is OK to sacrifice certain segments of the economy—and such workers’ associated livelihoods—in order to unlock growth elsewhere. Sullivan posits that “there are aspects of work that are inherent to what it means to have a good life, … and [it’s] incumbent on us to build an economy where everybody has access to humanizing ways where they can be a part of the economy.” Such an outlook is surely a better ideal to aim toward than the ruthless maximization of economic output at all costs.
+Sullivan admits that “there are some pretty dire projections” about jobs getting replaced by AI. She explains that this raises not only economic questions but ethical ones, like if it is OK to sacrifice certain segments of the economy—and such workers’ associated livelihoods—in order to unlock growth elsewhere. Sullivan posits that “there are aspects of work that are inherent to what it means to have a good life, … and \[it’s\] incumbent on us to build an economy where everybody has access to humanizing ways where they can be a part of the economy.” Such an outlook is surely a better ideal to aim toward than the ruthless maximization of economic output at all costs.
 
 This isn’t the first time we’ve been warned about maximizing economic output, either. In Bertrand Russell’s famous 1932 essay, [In Praise of Idleness](https://harpers.org/archive/1932/10/in-praise-of-idleness/), he contends “that a great deal of harm is being done in the modern world by the belief in the virtuousness of _work_, and that the road to happiness and prosperity lies in an organized diminution of work.” Immediately following this is Russell’s oft-cited definition of work[^7]:
 

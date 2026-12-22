@@ -17,3 +17,5 @@ overrides:
     'undici@>=8.0.0 <8.12.2': '^8.12.2'
     # typescript-estree's minimatch ^10 range has a DoS advisory, fixed in 11.0.1
     'minimatch@>=10.0.0 <11.0.1': '^11.0.1'
+    # svimg → node-html-parser 6 → css-select 5 pins css-what 6, which has advisories fixed in 8.1.0
+    'css-what@<8.1.0': '^8.1.0'
