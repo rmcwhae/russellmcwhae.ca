@@ -198,81 +198,81 @@ Let’s therefore examine what the Bible itself says about intelligent design be
 Here are some of the questions God then asks Job:
 
 > “Who is this that obscures my plans\
->     with words without knowledge?\
+>    with words without knowledge?\
 > Brace yourself like a man;\
->     I will question you,\
->     and you shall answer me.
+>    I will question you,\
+>    and you shall answer me.
 >
 > “Where were you when I laid the earth’s foundation?\
->     Tell me, if you understand.\
+>    Tell me, if you understand.\
 > Who marked off its dimensions? Surely you know!\
->     Who stretched a measuring line across it?\
+>    Who stretched a measuring line across it?\
 > On what were its footings set,\
->     or who laid its cornerstone …
+>    or who laid its cornerstone …
 >
 > “Who shut up the sea behind doors\
->     when it burst forth from the womb,\
+>    when it burst forth from the womb,\
 > when I made the clouds its garment\
->     and wrapped it in thick darkness,\
+>    and wrapped it in thick darkness,\
 > when I fixed limits for it\
->     and set its doors and bars in place,\
+>    and set its doors and bars in place,\
 > when I said, ‘This far you may come and no farther;\
->     here is where your proud waves halt’? …
+>    here is where your proud waves halt’? …
 >
 > “Have you journeyed to the springs of the sea\
->     or walked in the recesses of the deep?\
+>    or walked in the recesses of the deep?\
 > Have the gates of death been shown to you?\
->     Have you seen the gates of the deepest darkness?\
+>    Have you seen the gates of the deepest darkness?\
 > Have you comprehended the vast expanses of the earth?\
->     Tell me, if you know all this. …
+>    Tell me, if you know all this. …
 >
 > “Have you entered the storehouses of the snow\
->     or seen the storehouses of the hail,\
+>    or seen the storehouses of the hail,\
 > which I reserve for times of trouble,\
->     for days of war and battle?\
+>    for days of war and battle?\
 > What is the way to the place where the lightning is dispersed,\
->     or the place where the east winds are scattered over the earth?\
+>    or the place where the east winds are scattered over the earth?\
 > Who cuts a channel for the torrents of rain,\
->     and a path for the thunderstorm,\
+>    and a path for the thunderstorm,\
 > to water a land where no one lives,\
->     an uninhabited desert,\
+>    an uninhabited desert,\
 > to satisfy a desolate wasteland\
->     and make it sprout with grass?\
+>    and make it sprout with grass?\
 > Does the rain have a father?\
->     Who fathers the drops of dew?\
+>    Who fathers the drops of dew?\
 > From whose womb comes the ice?\
->     Who gives birth to the frost from the heavens\
+>    Who gives birth to the frost from the heavens\
 > when the waters become hard as stone,\
->     when the surface of the deep is frozen?
+>    when the surface of the deep is frozen?
 >
 > “Can you bind the chains of the Pleiades?\
->     Can you loosen Orion’s belt?\
+>    Can you loosen Orion’s belt?\
 > Can you bring forth the constellations in their seasons\
->     or lead out the Bear with its cubs?\
+>    or lead out the Bear with its cubs?\
 > Do you know the laws of the heavens?\
->     Can you set up God’s dominion over the earth?
+>    Can you set up God’s dominion over the earth?
 >
 > “Can you raise your voice to the clouds\
->     and cover yourself with a flood of water?\
+>    and cover yourself with a flood of water?\
 > Do you send the lightning bolts on their way?\
->     Do they report to you, ‘Here we are’?\
+>    Do they report to you, ‘Here we are’?\
 > Who gives the ibis wisdom\
->     or gives the rooster understanding?\
+>    or gives the rooster understanding?\
 > Who has the wisdom to count the clouds?\
->     Who can tip over the water jars of the heavens\
+>    Who can tip over the water jars of the heavens\
 > when the dust becomes hard\
->     and the clods of earth stick together? …
+>    and the clods of earth stick together? …
 >
 > Then Job replied to the L|*ord*:
 >
 > “I know that you can do all things;\
->     no purpose of yours can be thwarted.\
+>    no purpose of yours can be thwarted.\
 > You asked, ‘Who is this that obscures my plans without knowledge?’\
->     Surely I spoke of things I did not understand,\
->     things too wonderful for me to know. …
+>    Surely I spoke of things I did not understand,\
+>    things too wonderful for me to know. …
 >
 > Therefore I despise myself\
->     and repent in dust and ashes. (Job 38:1–42:6)
+>    and repent in dust and ashes. (Job 38:1–42:6)
 
 “In sixty-four questions,” Zacharias continues, “God presented Job with the great mysteries of this tightly knit universe, at once intelligible and mysterious. For Job, the splendor was now too great to miss. The designer who had designed the world could also bring design out of Job’s suffering. He was now willing to see the purpose for all life through the eyes of God.” Job’s prosperity was then restored to double what it had been (Job 42:10–13). While the Book of Job gives a glimpse into God’s design of the world, Job himself admits that he “spoke of things \[he\] did not understand, thing too wonderful for \[him\] to know.” Critics may dismiss this as an evasion instead of a proper explanation; however, this same scenario applies equally to naturalistic explanations of the universe, as Zacharias demonstrates:
 

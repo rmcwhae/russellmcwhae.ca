@@ -4,7 +4,6 @@ import readingTime from 'reading-time/lib/reading-time'
 import { extractPreview } from '#lib/utils/string/index.js'
 
 interface PostMetadata {
-    slug?: string
     title: string
     date: string
     draft?: boolean
@@ -32,8 +31,7 @@ const postSources = import.meta.glob('/content/journal/*.md', {
 
 const posts: Post[] = Object.entries(postMetadata)
     .map(([path, metadata]) => {
-        const slug =
-            metadata.slug || (path.split('/').pop()?.replace('.md', '') ?? '')
+        const slug = path.split('/').pop()?.replace('.md', '') ?? ''
         const rawSource = postSources[path] ?? ''
 
         return {
