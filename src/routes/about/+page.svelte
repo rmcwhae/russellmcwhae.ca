@@ -165,11 +165,22 @@
                         title: 'What I use',
                         description: 'Tools used in my work.',
                     },
+                ]}
+            />
+            <LinkList
+                heading="Previous Website Versions"
+                items={[
                     {
                         href: 'https://2021.russellmcwhae.ca',
-                        title: 'Previous website',
+                        title: '2021',
                         description:
                             'This site as it looked before the LLM era.',
+                        external: true,
+                    },
+                    {
+                        href: 'https://2016.russellmcwhae.ca',
+                        title: '2016',
+                        description: 'Hand-coded in PHP.',
                         external: true,
                     },
                 ]}
